@@ -1,0 +1,26 @@
+table dim_classe
+	lineageTag: 91e879e5-8d05-4cf1-8919-4433eb811192
+
+	column claCodigo
+		dataType: int64
+		formatString: 0
+		lineageTag: ea76b04e-0278-47b7-9de8-519630e4314d
+		summarizeBy: none
+		sourceColumn: claCodigo
+
+	column claDescricao
+		dataType: string
+		lineageTag: e8aaa95b-b1cd-45ff-9b09-a04274437418
+		summarizeBy: none
+		sourceColumn: claDescricao
+
+	partition dim_classe = m
+		mode: import
+		source =
+				let
+					Origem = Csv.Document(File.Contents("C:\Users\Lucas\Documents\Projects\pos_vitor\data\dim_classe.csv"),[Delimiter=";", Columns=2, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+					Cabecalhos = Table.PromoteHeaders(Origem, [PromoteAllScalars=true]),
+					Tipos = Table.TransformColumnTypes(Cabecalhos,{{"claCodigo", Int64.Type}, {"claDescricao", type text}}, "pt-BR")
+				in
+					Tipos
+

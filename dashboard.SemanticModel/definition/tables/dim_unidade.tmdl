@@ -1,0 +1,32 @@
+table dim_unidade
+	lineageTag: 7c00367d-bff4-4bf2-8cc8-a92812b2f903
+
+	column uniCodigo
+		dataType: int64
+		formatString: 0
+		lineageTag: 68b5cd3c-b95a-4cee-8d61-b572cd04de3a
+		summarizeBy: none
+		sourceColumn: uniCodigo
+
+	column uniDescricao
+		dataType: string
+		lineageTag: 999f6dc0-5d4f-401e-acc2-122724cd03f2
+		summarizeBy: none
+		sourceColumn: uniDescricao
+
+	column uniSigla
+		dataType: string
+		lineageTag: 75d3fe8d-22cc-4b8d-aff6-1843f0c171b1
+		summarizeBy: none
+		sourceColumn: uniSigla
+
+	partition dim_unidade = m
+		mode: import
+		source =
+				let
+					Origem = Csv.Document(File.Contents("C:\Users\Lucas\Documents\Projects\pos_vitor\data\dim_unidade.csv"),[Delimiter=";", Columns=3, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+					Cabecalhos = Table.PromoteHeaders(Origem, [PromoteAllScalars=true]),
+					Tipos = Table.TransformColumnTypes(Cabecalhos,{{"uniCodigo", Int64.Type}, {"uniDescricao", type text}, {"uniSigla", type text}}, "pt-BR")
+				in
+					Tipos
+

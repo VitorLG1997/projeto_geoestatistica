@@ -1,0 +1,37 @@
+table dim_residuo
+	lineageTag: 7ebcf746-96c9-4e4a-ab95-8f1ee186cd0d
+
+	column resCodigoIbama
+		dataType: string
+		lineageTag: f7d1b146-1f4f-48c0-be99-f06f00b9870b
+		summarizeBy: none
+		sourceColumn: resCodigoIbama
+
+	column resDescricao
+		dataType: string
+		lineageTag: c67e50a5-f61b-41c6-b5da-181082f03c29
+		summarizeBy: none
+		sourceColumn: resDescricao
+
+	column categoria
+		dataType: string
+		lineageTag: 30ecc4c7-e06d-4f70-8754-cd68c34e1fed
+		summarizeBy: none
+		sourceColumn: categoria
+
+	column perigoso
+		dataType: string
+		lineageTag: 52662f02-b420-499a-942f-cfcd8329ffad
+		summarizeBy: none
+		sourceColumn: perigoso
+
+	partition dim_residuo = m
+		mode: import
+		source =
+				let
+					Origem = Csv.Document(File.Contents("C:\Users\Lucas\Documents\Projects\pos_vitor\data\dim_residuo.csv"),[Delimiter=";", Columns=4, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+					Cabecalhos = Table.PromoteHeaders(Origem, [PromoteAllScalars=true]),
+					Tipos = Table.TransformColumnTypes(Cabecalhos,{{"resCodigoIbama", type text}, {"resDescricao", type text}, {"categoria", type text}, {"perigoso", type text}}, "pt-BR")
+				in
+					Tipos
+

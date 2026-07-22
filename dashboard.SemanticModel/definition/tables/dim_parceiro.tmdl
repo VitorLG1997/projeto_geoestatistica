@@ -1,0 +1,66 @@
+table dim_parceiro
+	lineageTag: 8ac4d266-dd89-461e-9750-aef495995f96
+
+	column parCodigo
+		dataType: int64
+		formatString: 0
+		lineageTag: d5947883-15f6-4fed-b862-d97a78f73e1d
+		summarizeBy: none
+		sourceColumn: parCodigo
+
+	column parDescricao
+		dataType: string
+		lineageTag: 949ba8a5-a670-4c42-b317-0e59edfc27e1
+		summarizeBy: none
+		sourceColumn: parDescricao
+
+	column parCnpj
+		dataType: string
+		lineageTag: 42a51936-ce10-45d1-8469-b2bc2430b324
+		summarizeBy: none
+		sourceColumn: parCnpj
+
+	column tipoParceiro
+		dataType: string
+		lineageTag: 93f3ada8-dbc5-4cb3-a7f5-1cb173fedaf3
+		summarizeBy: none
+		sourceColumn: tipoParceiro
+
+	column municipio
+		dataType: string
+		lineageTag: 7a251cc2-144e-4044-ae6d-3de9b97f4ff1
+		summarizeBy: none
+		sourceColumn: municipio
+
+	column latitude
+		dataType: double
+		formatString: 0.00000
+		lineageTag: 133fdd56-4ce5-4906-9069-df3bd3903149
+		dataCategory: Latitude
+		summarizeBy: none
+		sourceColumn: latitude
+
+	column longitude
+		dataType: double
+		formatString: 0.00000
+		lineageTag: 4099209b-1174-40c6-a4e8-39f03bc731b2
+		dataCategory: Longitude
+		summarizeBy: none
+		sourceColumn: longitude
+
+	column uf
+		dataType: string
+		lineageTag: b2aea5ed-c67f-4ec3-a681-7d99ce9e5152
+		summarizeBy: none
+		sourceColumn: uf
+
+	partition dim_parceiro = m
+		mode: import
+		source =
+				let
+					Origem = Csv.Document(File.Contents("C:\Users\Lucas\Documents\Projects\pos_vitor\data\dim_parceiro.csv"),[Delimiter=";", Columns=8, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+					Cabecalhos = Table.PromoteHeaders(Origem, [PromoteAllScalars=true]),
+					Tipos = Table.TransformColumnTypes(Cabecalhos,{{"parCodigo", Int64.Type}, {"parDescricao", type text}, {"parCnpj", type text}, {"tipoParceiro", type text}, {"municipio", type text}, {"latitude", type number}, {"longitude", type number}, {"uf", type text}}, "pt-BR")
+				in
+					Tipos
+

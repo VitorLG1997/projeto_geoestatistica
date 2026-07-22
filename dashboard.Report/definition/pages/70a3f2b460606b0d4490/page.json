@@ -1,0 +1,8 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "70a3f2b460606b0d4490",
+  "displayName": "Conformidade e Divergências",
+  "displayOption": "FitToPage",
+  "height": 720,
+  "width": 1280
+}

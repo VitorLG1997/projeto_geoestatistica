@@ -1,0 +1,26 @@
+﻿resCodigoIbama;resDescricao;categoria;perigoso
+010101;Residuos da extracao de minerios metalicos;Industrial;Nao
+010102;Residuos da extracao de minerios nao metalicos;Industrial;Nao
+060102(*);Acido cloridrico;Perigoso;Sim
+060103(*);Acido fluoridrico;Perigoso;Sim
+080111(*);Residuos de tintas e vernizes com solventes;Perigoso;Sim
+120109(*);Emulsoes e solucoes de maquinagem sem halogeneos;Perigoso;Sim
+130205(*);Oleos minerais nao clorados de motor;Perigoso;Sim
+150110(*);Embalagens contaminadas;Perigoso;Sim
+150102;Embalagens de plastico;Reciclavel;Nao
+150101;Embalagens de papel e cartao;Reciclavel;Nao
+160601(*);Baterias de chumbo;Perigoso;Sim
+170101;Betao (concreto);RCC;Nao
+170201;Madeira;RCC;Nao
+170405;Ferro e aco;RCC;Nao
+170504;Solos e rochas;RCC;Nao
+170605(*);Materiais de construcao com amianto;RCC;Sim
+180101(*);Objetos cortantes e perfurantes;RSS;Sim
+180103(*);Residuos infectantes de servicos de saude;RSS;Sim
+180109;Medicamentos fora de uso;RSS;Sim
+190805;Lamas do tratamento de aguas residuais urbanas;Industrial;Nao
+200121(*);Lampadas fluorescentes e de vapor de mercurio;Perigoso;Sim
+200132;Medicamentos fora de validade;RSS;Sim
+200301;Residuos solidos urbanos indiferenciados;Urbano;Nao
+200304;Lodos de fossas septicas;Urbano;Nao
+200307;Monstros (residuos volumosos);Urbano;Nao

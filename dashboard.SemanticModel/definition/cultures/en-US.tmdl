@@ -1,0 +1,5791 @@
+cultureInfo en-US
+
+	linguisticMetadata =
+			{
+			  "Version": "4.1.0",
+			  "Language": "en-US",
+			  "Entities": {
+			    "dim_acondicionamento": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_acondicionamento"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dim acondicionamento": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "dim_acondicionamento": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_acondicionamento.tia_codigo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_acondicionamento",
+			          "ConceptualProperty": "tiaCodigo"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "tia codigo": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "tiaCodigo": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_acondicionamento.tia_descricao": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_acondicionamento",
+			          "ConceptualProperty": "tiaDescricao"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "tia descricao": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "tiaDescricao": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_calendario": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_calendario"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dim calendario": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "dim_calendario": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_calendario.data": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_calendario",
+			          "ConceptualProperty": "Data"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "data": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "date": {
+			            "State": "Generated",
+			            "Weight": 0.7
+			          }
+			        },
+			        {
+			          "information": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "fact": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "info": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "statistic": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "document": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "figure": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "record": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "dim_calendario.ano": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_calendario",
+			          "ConceptualProperty": "Ano"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ano": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dim_calendario.me": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_calendario",
+			          "ConceptualProperty": "Mes"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "me": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dim_calendario.nome_me": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_calendario",
+			          "ConceptualProperty": "NomeMes"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "nome me": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "NomeMes": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_calendario.ano_me": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_calendario",
+			          "ConceptualProperty": "AnoMes"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ano me": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "AnoMes": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_calendario.trimestre": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_calendario",
+			          "ConceptualProperty": "Trimestre"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "trimestre": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dim_calendario.semana": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_calendario",
+			          "ConceptualProperty": "Semana"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "semana": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dim_classe": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_classe"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dim classe": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "dim_classe": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_classe.cla_codigo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_classe",
+			          "ConceptualProperty": "claCodigo"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "cla codigo": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "claCodigo": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_classe.cla_descricao": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_classe",
+			          "ConceptualProperty": "claDescricao"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "cla descricao": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "claDescricao": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_estado_fisico": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_estado_fisico"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dim estado fisico": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "dim_estado_fisico": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_estado_fisico.tie_codigo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_estado_fisico",
+			          "ConceptualProperty": "tieCodigo"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "tie codigo": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "tieCodigo": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_estado_fisico.tie_descricao": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_estado_fisico",
+			          "ConceptualProperty": "tieDescricao"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "tie descricao": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "tieDescricao": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_grupo_embalagem": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_grupo_embalagem"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dim grupo embalagem": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "dim_grupo_embalagem": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_grupo_embalagem.gre_codigo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_grupo_embalagem",
+			          "ConceptualProperty": "greCodigo"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "gre codigo": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "greCodigo": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_grupo_embalagem.gre_descricao": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_grupo_embalagem",
+			          "ConceptualProperty": "greDescricao"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "gre descricao": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "greDescricao": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "Grupo de Embalagem": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "dim_parceiro": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_parceiro"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dim parceiro": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "dim_parceiro": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_parceiro.par_codigo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_parceiro",
+			          "ConceptualProperty": "parCodigo"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "par codigo": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "parCodigo": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_parceiro.par_descricao": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_parceiro",
+			          "ConceptualProperty": "parDescricao"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "par descricao": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "parDescricao": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_parceiro.par_cnpj": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_parceiro",
+			          "ConceptualProperty": "parCnpj"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "par cnpj": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "parCnpj": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_parceiro.tipo_parceiro": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_parceiro",
+			          "ConceptualProperty": "tipoParceiro"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "tipo parceiro": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "tipoParceiro": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_parceiro.municipio": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_parceiro",
+			          "ConceptualProperty": "municipio"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "municipio": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dim_parceiro.latitude": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_parceiro",
+			          "ConceptualProperty": "latitude"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "latitude": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "leeway": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "freedom": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "autonomy": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "liberty": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "opportunity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "room": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "scope": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "space": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "rope": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "location": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        }
+			      ]
+			    },
+			    "dim_parceiro.longitude": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_parceiro",
+			          "ConceptualProperty": "longitude"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "longitude": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dim_parceiro.uf": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_parceiro",
+			          "ConceptualProperty": "uf"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "uf": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dim_residuo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_residuo"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dim residuo": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "dim_residuo": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_residuo.res_codigo_ibama": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_residuo",
+			          "ConceptualProperty": "resCodigoIbama"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "res codigo ibama": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "resCodigoIbama": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_residuo.res_descricao": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_residuo",
+			          "ConceptualProperty": "resDescricao"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "res descricao": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "resDescricao": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "Resíduo": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "dim_residuo.categoria": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_residuo",
+			          "ConceptualProperty": "categoria"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "categoria": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dim_residuo.perigoso": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_residuo",
+			          "ConceptualProperty": "perigoso"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "perigoso": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dim_situacao": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_situacao"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dim situacao": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "dim_situacao": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_situacao.sim_codigo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_situacao",
+			          "ConceptualProperty": "simCodigo"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "sim codigo": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "simCodigo": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_situacao.sim_descricao": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_situacao",
+			          "ConceptualProperty": "simDescricao"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "sim descricao": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "simDescricao": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_tratamento": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_tratamento"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dim tratamento": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "dim_tratamento": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_tratamento.tra_codigo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_tratamento",
+			          "ConceptualProperty": "traCodigo"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "tra codigo": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "traCodigo": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_tratamento.tra_descricao": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_tratamento",
+			          "ConceptualProperty": "traDescricao"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "tra descricao": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "traDescricao": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_tratamento.destinacao_final": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_tratamento",
+			          "ConceptualProperty": "destinacaoFinal"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "destinacao final": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "destinacaoFinal": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "destinacao decider": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.451
+			          }
+			        }
+			      ]
+			    },
+			    "dim_unidade": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_unidade"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dim unidade": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "dim_unidade": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_unidade.uni_codigo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_unidade",
+			          "ConceptualProperty": "uniCodigo"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "uni codigo": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "uniCodigo": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_unidade.uni_descricao": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_unidade",
+			          "ConceptualProperty": "uniDescricao"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "uni descricao": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "uniDescricao": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_unidade.uni_sigla": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_unidade",
+			          "ConceptualProperty": "uniSigla"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "uni sigla": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "uniSigla": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fato_mtr": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fato_mtr"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "fato mtr": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "fato_mtr": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fato_mtr.man_numero": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fato_mtr",
+			          "ConceptualProperty": "manNumero"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "man numero": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "manNumero": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fato_mtr.seu_codigo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fato_mtr",
+			          "ConceptualProperty": "seuCodigo"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "seu codigo": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "seuCodigo": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fato_mtr.data_expedicao": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fato_mtr",
+			          "ConceptualProperty": "dataExpedicao"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "data expedicao": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "dataExpedicao": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "date": {
+			            "State": "Generated",
+			            "Weight": 0.7
+			          }
+			        },
+			        {
+			          "information expedicao": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "fact expedicao": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "info expedicao": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "statistic expedicao": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "document expedicao": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "figure expedicao": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "record expedicao": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "fato_mtr.data_recebimento": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fato_mtr",
+			          "ConceptualProperty": "dataRecebimento"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "data recebimento": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "dataRecebimento": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "date": {
+			            "State": "Generated",
+			            "Weight": 0.7
+			          }
+			        },
+			        {
+			          "information recebimento": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "fact recebimento": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "info recebimento": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "statistic recebimento": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "document recebimento": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "figure recebimento": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "record recebimento": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "fato_mtr.dias_em_transito": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fato_mtr",
+			          "ConceptualProperty": "diasEmTransito"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dias em transito": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "diasEmTransito": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fato_mtr.par_codigo_gerador": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fato_mtr",
+			          "ConceptualProperty": "parCodigoGerador"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "par codigo gerador": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "parCodigoGerador": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fato_mtr.par_codigo_transportador": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fato_mtr",
+			          "ConceptualProperty": "parCodigoTransportador"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "par codigo transportador": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "parCodigoTransportador": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fato_mtr.par_codigo_destinador": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fato_mtr",
+			          "ConceptualProperty": "parCodigoDestinador"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "par codigo destinador": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "parCodigoDestinador": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fato_mtr.par_codigo_armazenador": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fato_mtr",
+			          "ConceptualProperty": "parCodigoArmazenador"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "par codigo armazenador": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "parCodigoArmazenador": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fato_mtr.possui_armazenador_temporario": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fato_mtr",
+			          "ConceptualProperty": "possuiArmazenadorTemporario"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "possui armazenador temporario": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "possuiArmazenadorTemporario": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fato_mtr.sim_codigo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fato_mtr",
+			          "ConceptualProperty": "simCodigo"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "sim codigo": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "simCodigo": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fato_mtr.nome_motorista": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fato_mtr",
+			          "ConceptualProperty": "nomeMotorista"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "nome motorista": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "nomeMotorista": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fato_mtr.placa_veiculo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fato_mtr",
+			          "ConceptualProperty": "placaVeiculo"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "placa veiculo": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "placaVeiculo": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fato_mtr.nome_responsavel": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fato_mtr",
+			          "ConceptualProperty": "nomeResponsavel"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "nome responsavel": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "nomeResponsavel": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fato_mtr.man_justificativa_cancelamento": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fato_mtr",
+			          "ConceptualProperty": "manJustificativaCancelamento"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "man justificativa cancelamento": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "manJustificativaCancelamento": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fato_mtr_residuo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fato_mtr_residuo"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "fato mtr residuo": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "fato_mtr_residuo": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fato_mtr_residuo.man_numero": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fato_mtr_residuo",
+			          "ConceptualProperty": "manNumero"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "man numero": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "manNumero": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "MTR": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "fato_mtr_residuo.res_codigo_ibama": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fato_mtr_residuo",
+			          "ConceptualProperty": "resCodigoIbama"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "res codigo ibama": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "resCodigoIbama": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fato_mtr_residuo.cla_codigo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fato_mtr_residuo",
+			          "ConceptualProperty": "claCodigo"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "cla codigo": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "claCodigo": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fato_mtr_residuo.uni_codigo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fato_mtr_residuo",
+			          "ConceptualProperty": "uniCodigo"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "uni codigo": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "uniCodigo": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fato_mtr_residuo.tie_codigo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fato_mtr_residuo",
+			          "ConceptualProperty": "tieCodigo"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "tie codigo": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "tieCodigo": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fato_mtr_residuo.tia_codigo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fato_mtr_residuo",
+			          "ConceptualProperty": "tiaCodigo"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "tia codigo": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "tiaCodigo": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fato_mtr_residuo.tra_codigo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fato_mtr_residuo",
+			          "ConceptualProperty": "traCodigo"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "tra codigo": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "traCodigo": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fato_mtr_residuo.mar_quantidade": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fato_mtr_residuo",
+			          "ConceptualProperty": "marQuantidade"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "mar quantidade": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "marQuantidade": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fato_mtr_residuo.mar_quantidade_recebida": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fato_mtr_residuo",
+			          "ConceptualProperty": "marQuantidadeRecebida"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "mar quantidade recebida": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "marQuantidadeRecebida": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fato_mtr_residuo.mar_densidade": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fato_mtr_residuo",
+			          "ConceptualProperty": "marDensidade"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "mar densidade": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "marDensidade": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fato_mtr_residuo.mar_numero_ONU": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fato_mtr_residuo",
+			          "ConceptualProperty": "marNumeroONU"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "mar numero ONU": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "marNumeroONU": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fato_mtr_residuo.mar_classe_risco": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fato_mtr_residuo",
+			          "ConceptualProperty": "marClasseRisco"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "mar classe risco": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "marClasseRisco": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "Classe de Risco": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "fato_mtr_residuo.mar_nome_embarque": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fato_mtr_residuo",
+			          "ConceptualProperty": "marNomeEmbarque"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "mar nome embarque": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "marNomeEmbarque": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fato_mtr_residuo.gre_codigo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fato_mtr_residuo",
+			          "ConceptualProperty": "greCodigo"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "gre codigo": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "greCodigo": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fato_mtr_residuo.mar_justificativa": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fato_mtr_residuo",
+			          "ConceptualProperty": "marJustificativa"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "mar justificativa": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "marJustificativa": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "Justificativa": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "fato_mtr_residuo.residuo_perigoso": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fato_mtr_residuo",
+			          "ConceptualProperty": "residuoPerigoso"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "residuo perigoso": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "residuoPerigoso": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fato_mtr_residuo.quantidade_ton": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fato_mtr_residuo",
+			          "ConceptualProperty": "quantidadeTon"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "quantidade ton": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "quantidadeTon": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "quantidade load": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "quantidade lot": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "quantidade mass": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "quantidade mountain": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "quantidade heap": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "quantidade stack": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "quantidade bushel": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "quantidade ocean": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "Expedida (t)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "fato_mtr_residuo.quantidade_recebida_ton": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fato_mtr_residuo",
+			          "ConceptualProperty": "quantidadeRecebidaTon"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "quantidade recebida ton": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "quantidadeRecebidaTon": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "quantidade recebida load": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "quantidade recebida lot": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "quantidade recebida mass": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "quantidade recebida mountain": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "quantidade recebida heap": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "quantidade recebida stack": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "quantidade recebida bushel": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "quantidade recebida ocean": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "Recebida (t)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "fato_mtr_residuo.tem_divergencia": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fato_mtr_residuo",
+			          "ConceptualProperty": "temDivergencia"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "tem divergencia": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "temDivergencia": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "_medida": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.medida": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Medidas"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "medida": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.massa_expedida_t": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Massa Expedida (t)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "massa expedida (t)": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "massa expedida": {
+			            "State": "Generated",
+			            "Weight": 0.75
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.massa_recebida_t": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Massa Recebida (t)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "massa recebida (t)": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "massa recebida": {
+			            "State": "Generated",
+			            "Weight": 0.75
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.qtd_MTR": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Qtd MTR"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "qtd MTR": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.MTRs_recebidos": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "MTRs Recebidos"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "MTRs recebidos": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.taxa_de_recebimento_": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Taxa de Recebimento %"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "taxa de recebimento %": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "taxon de recebimento percentage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.771
+			          }
+			        },
+			        {
+			          "taxon de recebimento pct": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.748
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.MTRs_pendentes": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "MTRs Pendentes"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "MTRs pendentes": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.divergência_de_massa_t": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Divergência de Massa (t)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "divergência de massa (t)": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "divergência de massa": {
+			            "State": "Generated",
+			            "Weight": 0.75
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.divergência_": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Divergência %"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "divergência %": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "divergência percentage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "divergência pct": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.taxa_de_recuperação_": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Taxa de Recuperação %"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "taxa de recuperação %": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "taxon de recuperação percentage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.771
+			          }
+			        },
+			        {
+			          "taxon de recuperação pct": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.748
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.massa_perigosa_t": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Massa Perigosa (t)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "massa perigosa (t)": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "massa perigosa": {
+			            "State": "Generated",
+			            "Weight": 0.75
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.tempo_médio_em_trânsito": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Tempo Médio em Trânsito"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "tempo médio em trânsito": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.massa_expedida_YTD": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Massa Expedida YTD"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "massa expedida YTD": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "massa expedida year to date": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.623
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.massa_expedida_destinador": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Massa Expedida (Destinador)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "massa expedida (destinador)": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "massa expedida": {
+			            "State": "Generated",
+			            "Weight": 0.75
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.massa_recebida_destinador": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Massa Recebida (Destinador)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "massa recebida (destinador)": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "massa recebida": {
+			            "State": "Generated",
+			            "Weight": 0.75
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.MTRs_pendentes_há_mais_de_30_dias": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "MTRs Pendentes há mais de 30 dias"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "MTRs pendentes há mais de 30 dias": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    }
+			  },
+			  "Relationships": {
+			    "fato_mtr_residuo_has_dim_grupo_embalagem": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_mtr_residuo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_mtr_residuo": {
+			          "Target": {
+			            "Entity": "fato_mtr_residuo"
+			          }
+			        },
+			        "dim_grupo_embalagem": {
+			          "Target": {
+			            "Entity": "dim_grupo_embalagem"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_mtr_residuo"
+			            },
+			            "Object": {
+			              "Role": "dim_grupo_embalagem"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_mtr_residuos_have_dim_grupo_embalagems"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_grupo_embalagem"
+			            },
+			            "Object": {
+			              "Role": "fato_mtr_residuo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_grupo_embalagems_have_fato_mtr_residuos"
+			        }
+			      ]
+			    },
+			    "fato_mtr_residuo_has_dim_acondicionamento": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_mtr_residuo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_mtr_residuo": {
+			          "Target": {
+			            "Entity": "fato_mtr_residuo"
+			          }
+			        },
+			        "dim_acondicionamento": {
+			          "Target": {
+			            "Entity": "dim_acondicionamento"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_mtr_residuo"
+			            },
+			            "Object": {
+			              "Role": "dim_acondicionamento"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_mtr_residuos_have_dim_acondicionamentos"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_acondicionamento"
+			            },
+			            "Object": {
+			              "Role": "fato_mtr_residuo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_acondicionamentos_have_fato_mtr_residuos"
+			        }
+			      ]
+			    },
+			    "fato_mtr_residuo_has_dim_estado_fisico": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_mtr_residuo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_mtr_residuo": {
+			          "Target": {
+			            "Entity": "fato_mtr_residuo"
+			          }
+			        },
+			        "dim_estado_fisico": {
+			          "Target": {
+			            "Entity": "dim_estado_fisico"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_mtr_residuo"
+			            },
+			            "Object": {
+			              "Role": "dim_estado_fisico"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_mtr_residuos_have_dim_estado_fisicos"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_estado_fisico"
+			            },
+			            "Object": {
+			              "Role": "fato_mtr_residuo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_estado_fisicos_have_fato_mtr_residuos"
+			        }
+			      ]
+			    },
+			    "fato_mtr_residuo_has_dim_tratamento": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_mtr_residuo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_mtr_residuo": {
+			          "Target": {
+			            "Entity": "fato_mtr_residuo"
+			          }
+			        },
+			        "dim_tratamento": {
+			          "Target": {
+			            "Entity": "dim_tratamento"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_mtr_residuo"
+			            },
+			            "Object": {
+			              "Role": "dim_tratamento"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_mtr_residuos_have_dim_tratamentos"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_tratamento"
+			            },
+			            "Object": {
+			              "Role": "fato_mtr_residuo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_tratamentos_have_fato_mtr_residuos"
+			        }
+			      ]
+			    },
+			    "fato_mtr_residuo_has_dim_unidade": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_mtr_residuo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_mtr_residuo": {
+			          "Target": {
+			            "Entity": "fato_mtr_residuo"
+			          }
+			        },
+			        "dim_unidade": {
+			          "Target": {
+			            "Entity": "dim_unidade"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_mtr_residuo"
+			            },
+			            "Object": {
+			              "Role": "dim_unidade"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_mtr_residuos_have_dim_unidades"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_unidade"
+			            },
+			            "Object": {
+			              "Role": "fato_mtr_residuo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_unidades_have_fato_mtr_residuos"
+			        }
+			      ]
+			    },
+			    "fato_mtr_residuo_has_dim_classe": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_mtr_residuo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_mtr_residuo": {
+			          "Target": {
+			            "Entity": "fato_mtr_residuo"
+			          }
+			        },
+			        "dim_classe": {
+			          "Target": {
+			            "Entity": "dim_classe"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_mtr_residuo"
+			            },
+			            "Object": {
+			              "Role": "dim_classe"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_mtr_residuos_have_dim_classes"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_classe"
+			            },
+			            "Object": {
+			              "Role": "fato_mtr_residuo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_classes_have_fato_mtr_residuos"
+			        }
+			      ]
+			    },
+			    "fato_mtr_residuo_has_dim_residuo": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_mtr_residuo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_mtr_residuo": {
+			          "Target": {
+			            "Entity": "fato_mtr_residuo"
+			          }
+			        },
+			        "dim_residuo": {
+			          "Target": {
+			            "Entity": "dim_residuo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_mtr_residuo"
+			            },
+			            "Object": {
+			              "Role": "dim_residuo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_mtr_residuos_have_dim_residuos"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_residuo"
+			            },
+			            "Object": {
+			              "Role": "fato_mtr_residuo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_residuos_have_fato_mtr_residuos"
+			        }
+			      ]
+			    },
+			    "fato_mtr_residuo_has_fato_mtr": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_mtr_residuo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_mtr_residuo": {
+			          "Target": {
+			            "Entity": "fato_mtr_residuo"
+			          }
+			        },
+			        "fato_mtr": {
+			          "Target": {
+			            "Entity": "fato_mtr"
+			          },
+			          "Nouns": [
+			            {
+			              "MTR": {
+			                "State": "Generated"
+			              }
+			            }
+			          ]
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_mtr_residuo"
+			            },
+			            "Object": {
+			              "Role": "fato_mtr"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_mtr_residuos_have_fato_mtr"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_mtr"
+			            },
+			            "Object": {
+			              "Role": "fato_mtr_residuo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_mtr_have_fato_mtr_residuos"
+			        }
+			      ]
+			    },
+			    "fato_mtr_has_dim_calendario": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_mtr"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_mtr": {
+			          "Target": {
+			            "Entity": "fato_mtr"
+			          }
+			        },
+			        "dim_calendario": {
+			          "Target": {
+			            "Entity": "dim_calendario"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_mtr"
+			            },
+			            "Object": {
+			              "Role": "dim_calendario"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_mtr_have_dim_calendarios"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_calendario"
+			            },
+			            "Object": {
+			              "Role": "fato_mtr"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_calendarios_have_fato_mtr"
+			        }
+			      ]
+			    },
+			    "fato_mtr_has_dim_parceiro": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_mtr"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_mtr": {
+			          "Target": {
+			            "Entity": "fato_mtr"
+			          }
+			        },
+			        "dim_parceiro": {
+			          "Target": {
+			            "Entity": "dim_parceiro"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_mtr"
+			            },
+			            "Object": {
+			              "Role": "dim_parceiro"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_mtr_have_dim_parceiros"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_parceiro"
+			            },
+			            "Object": {
+			              "Role": "fato_mtr"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_parceiros_have_fato_mtr"
+			        }
+			      ]
+			    },
+			    "fato_mtr_has_dim_situacao": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_mtr"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_mtr": {
+			          "Target": {
+			            "Entity": "fato_mtr"
+			          }
+			        },
+			        "dim_situacao": {
+			          "Target": {
+			            "Entity": "dim_situacao"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_mtr"
+			            },
+			            "Object": {
+			              "Role": "dim_situacao"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_mtr_have_dim_situacaos"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_situacao"
+			            },
+			            "Object": {
+			              "Role": "fato_mtr"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_situacaos_have_fato_mtr"
+			        }
+			      ]
+			    },
+			    "fato_mtr_residuo_has_entity__medida_MTRs_pendentes_há_mais_de_30_dias": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_mtr_residuo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_mtr_residuo": {
+			          "Target": {
+			            "Entity": "fato_mtr_residuo"
+			          }
+			        },
+			        "entity__medida.MTRs_pendentes_há_mais_de_30_dias": {
+			          "Target": {
+			            "Entity": "entity__medida.MTRs_pendentes_há_mais_de_30_dias"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_mtr_residuo"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.MTRs_pendentes_há_mais_de_30_dias"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_mtr_residuos_have_MTRs_pendentes_há_mais_de_30_dias"
+			        }
+			      ]
+			    },
+			    "fato_mtr_residuo_has_entity__medida_massa_recebida_destinador": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_mtr_residuo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_mtr_residuo": {
+			          "Target": {
+			            "Entity": "fato_mtr_residuo"
+			          }
+			        },
+			        "entity__medida.massa_recebida_destinador": {
+			          "Target": {
+			            "Entity": "entity__medida.massa_recebida_destinador"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_mtr_residuo"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.massa_recebida_destinador"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_mtr_residuos_have_massa_recebida_destinador"
+			        }
+			      ]
+			    },
+			    "fato_mtr_residuo_has_entity__medida_massa_expedida_destinador": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_mtr_residuo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_mtr_residuo": {
+			          "Target": {
+			            "Entity": "fato_mtr_residuo"
+			          }
+			        },
+			        "entity__medida.massa_expedida_destinador": {
+			          "Target": {
+			            "Entity": "entity__medida.massa_expedida_destinador"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_mtr_residuo"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.massa_expedida_destinador"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_mtr_residuos_have_massa_expedida_destinador"
+			        }
+			      ]
+			    },
+			    "fato_mtr_residuo_has_entity__medida_massa_expedida_YTD": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_mtr_residuo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_mtr_residuo": {
+			          "Target": {
+			            "Entity": "fato_mtr_residuo"
+			          }
+			        },
+			        "entity__medida.massa_expedida_YTD": {
+			          "Target": {
+			            "Entity": "entity__medida.massa_expedida_YTD"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_mtr_residuo"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.massa_expedida_YTD"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_mtr_residuos_have_massa_expedida_YTD"
+			        }
+			      ]
+			    },
+			    "dim_calendario_has_entity__medida_massa_expedida_YTD": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_calendario"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_calendario": {
+			          "Target": {
+			            "Entity": "dim_calendario"
+			          }
+			        },
+			        "entity__medida.massa_expedida_YTD": {
+			          "Target": {
+			            "Entity": "entity__medida.massa_expedida_YTD"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_calendario"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.massa_expedida_YTD"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_calendarios_have_massa_expedida_YTD"
+			        }
+			      ]
+			    },
+			    "fato_mtr_has_entity__medida_tempo_médio_em_trânsito": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_mtr"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_mtr": {
+			          "Target": {
+			            "Entity": "fato_mtr"
+			          }
+			        },
+			        "entity__medida.tempo_médio_em_trânsito": {
+			          "Target": {
+			            "Entity": "entity__medida.tempo_médio_em_trânsito"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_mtr"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.tempo_médio_em_trânsito"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_mtr_have_tempo_médio_em_trânsito"
+			        }
+			      ]
+			    },
+			    "fato_mtr_residuo_has_entity__medida_massa_perigosa_t": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_mtr_residuo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_mtr_residuo": {
+			          "Target": {
+			            "Entity": "fato_mtr_residuo"
+			          }
+			        },
+			        "entity__medida.massa_perigosa_t": {
+			          "Target": {
+			            "Entity": "entity__medida.massa_perigosa_t"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_mtr_residuo"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.massa_perigosa_t"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_mtr_residuos_have_massa_perigosa_t"
+			        }
+			      ]
+			    },
+			    "fato_mtr_residuo_has_entity__medida_taxa_de_recuperação_": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_mtr_residuo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_mtr_residuo": {
+			          "Target": {
+			            "Entity": "fato_mtr_residuo"
+			          }
+			        },
+			        "entity__medida.taxa_de_recuperação_": {
+			          "Target": {
+			            "Entity": "entity__medida.taxa_de_recuperação_"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_mtr_residuo"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.taxa_de_recuperação_"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_mtr_residuos_have_taxa_de_recuperação_"
+			        }
+			      ]
+			    },
+			    "fato_mtr_residuo_has_entity__medida_divergência_": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_mtr_residuo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_mtr_residuo": {
+			          "Target": {
+			            "Entity": "fato_mtr_residuo"
+			          }
+			        },
+			        "entity__medida.divergência_": {
+			          "Target": {
+			            "Entity": "entity__medida.divergência_"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_mtr_residuo"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.divergência_"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_mtr_residuos_have_divergência_"
+			        }
+			      ]
+			    },
+			    "fato_mtr_residuo_has_entity__medida_divergência_de_massa_t": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_mtr_residuo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_mtr_residuo": {
+			          "Target": {
+			            "Entity": "fato_mtr_residuo"
+			          }
+			        },
+			        "entity__medida.divergência_de_massa_t": {
+			          "Target": {
+			            "Entity": "entity__medida.divergência_de_massa_t"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_mtr_residuo"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.divergência_de_massa_t"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_mtr_residuos_have_divergência_de_massa_t"
+			        }
+			      ]
+			    },
+			    "fato_mtr_residuo_has_entity__medida_MTRs_pendentes": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_mtr_residuo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_mtr_residuo": {
+			          "Target": {
+			            "Entity": "fato_mtr_residuo"
+			          }
+			        },
+			        "entity__medida.MTRs_pendentes": {
+			          "Target": {
+			            "Entity": "entity__medida.MTRs_pendentes"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_mtr_residuo"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.MTRs_pendentes"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_mtr_residuos_have_MTRs_pendentes"
+			        }
+			      ]
+			    },
+			    "fato_mtr_residuo_has_entity__medida_taxa_de_recebimento_": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_mtr_residuo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_mtr_residuo": {
+			          "Target": {
+			            "Entity": "fato_mtr_residuo"
+			          }
+			        },
+			        "entity__medida.taxa_de_recebimento_": {
+			          "Target": {
+			            "Entity": "entity__medida.taxa_de_recebimento_"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_mtr_residuo"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.taxa_de_recebimento_"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_mtr_residuos_have_taxa_de_recebimento_"
+			        }
+			      ]
+			    },
+			    "fato_mtr_residuo_has_entity__medida_MTRs_recebidos": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_mtr_residuo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_mtr_residuo": {
+			          "Target": {
+			            "Entity": "fato_mtr_residuo"
+			          }
+			        },
+			        "entity__medida.MTRs_recebidos": {
+			          "Target": {
+			            "Entity": "entity__medida.MTRs_recebidos"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_mtr_residuo"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.MTRs_recebidos"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_mtr_residuos_have_MTRs_recebidos"
+			        }
+			      ]
+			    },
+			    "fato_mtr_residuo_has_entity__medida_qtd_MTR": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_mtr_residuo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_mtr_residuo": {
+			          "Target": {
+			            "Entity": "fato_mtr_residuo"
+			          }
+			        },
+			        "entity__medida.qtd_MTR": {
+			          "Target": {
+			            "Entity": "entity__medida.qtd_MTR"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_mtr_residuo"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.qtd_MTR"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_mtr_residuos_have_qtd_MTR"
+			        }
+			      ]
+			    },
+			    "fato_mtr_residuo_has_entity__medida_massa_recebida_t": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_mtr_residuo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_mtr_residuo": {
+			          "Target": {
+			            "Entity": "fato_mtr_residuo"
+			          }
+			        },
+			        "entity__medida.massa_recebida_t": {
+			          "Target": {
+			            "Entity": "entity__medida.massa_recebida_t"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_mtr_residuo"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.massa_recebida_t"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_mtr_residuos_have_massa_recebida_t"
+			        }
+			      ]
+			    },
+			    "fato_mtr_residuo_has_entity__medida_massa_expedida_t": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_mtr_residuo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_mtr_residuo": {
+			          "Target": {
+			            "Entity": "fato_mtr_residuo"
+			          }
+			        },
+			        "entity__medida.massa_expedida_t": {
+			          "Target": {
+			            "Entity": "entity__medida.massa_expedida_t"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_mtr_residuo"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.massa_expedida_t"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_mtr_residuos_have_massa_expedida_t"
+			        }
+			      ]
+			    },
+			    "entity__medida_has_medida": {
+			      "Binding": {
+			        "ConceptualEntity": "_Medidas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "entity__medida": {
+			          "Target": {
+			            "Entity": "entity__medida"
+			          }
+			        },
+			        "entity__medida.medida": {
+			          "Target": {
+			            "Entity": "entity__medida.medida"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "entity__medida"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.medida"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "Phrasing_medidas_have_medidas"
+			        }
+			      ]
+			    },
+			    "fato_mtr_residuo_has_tem_divergencia": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_mtr_residuo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_mtr_residuo": {
+			          "Target": {
+			            "Entity": "fato_mtr_residuo"
+			          }
+			        },
+			        "fato_mtr_residuo.tem_divergencia": {
+			          "Target": {
+			            "Entity": "fato_mtr_residuo.tem_divergencia"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_mtr_residuo"
+			            },
+			            "Object": {
+			              "Role": "fato_mtr_residuo.tem_divergencia"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_mtr_residuos_have_tem_divergencias"
+			        }
+			      ]
+			    },
+			    "fato_mtr_residuo_has_quantidade_recebida_ton": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_mtr_residuo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_mtr_residuo": {
+			          "Target": {
+			            "Entity": "fato_mtr_residuo"
+			          }
+			        },
+			        "fato_mtr_residuo.quantidade_recebida_ton": {
+			          "Target": {
+			            "Entity": "fato_mtr_residuo.quantidade_recebida_ton"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_mtr_residuo"
+			            },
+			            "Object": {
+			              "Role": "fato_mtr_residuo.quantidade_recebida_ton"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_mtr_residuos_have_quantidade_recebida_tons"
+			        }
+			      ]
+			    },
+			    "fato_mtr_residuo_has_quantidade_ton": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_mtr_residuo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_mtr_residuo": {
+			          "Target": {
+			            "Entity": "fato_mtr_residuo"
+			          }
+			        },
+			        "fato_mtr_residuo.quantidade_ton": {
+			          "Target": {
+			            "Entity": "fato_mtr_residuo.quantidade_ton"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_mtr_residuo"
+			            },
+			            "Object": {
+			              "Role": "fato_mtr_residuo.quantidade_ton"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_mtr_residuos_have_quantidade_tons"
+			        }
+			      ]
+			    },
+			    "fato_mtr_residuo_has_residuo_perigoso": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_mtr_residuo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_mtr_residuo": {
+			          "Target": {
+			            "Entity": "fato_mtr_residuo"
+			          }
+			        },
+			        "fato_mtr_residuo.residuo_perigoso": {
+			          "Target": {
+			            "Entity": "fato_mtr_residuo.residuo_perigoso"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_mtr_residuo"
+			            },
+			            "Object": {
+			              "Role": "fato_mtr_residuo.residuo_perigoso"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_mtr_residuos_have_residuo_perigosos"
+			        }
+			      ]
+			    },
+			    "fato_mtr_residuo_has_mar_justificativa": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_mtr_residuo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_mtr_residuo": {
+			          "Target": {
+			            "Entity": "fato_mtr_residuo"
+			          }
+			        },
+			        "fato_mtr_residuo.mar_justificativa": {
+			          "Target": {
+			            "Entity": "fato_mtr_residuo.mar_justificativa"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_mtr_residuo"
+			            },
+			            "Object": {
+			              "Role": "fato_mtr_residuo.mar_justificativa"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_mtr_residuos_have_mar_justificativas"
+			        }
+			      ]
+			    },
+			    "fato_mtr_residuo_has_mar_nome_embarque": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_mtr_residuo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_mtr_residuo": {
+			          "Target": {
+			            "Entity": "fato_mtr_residuo"
+			          }
+			        },
+			        "fato_mtr_residuo.mar_nome_embarque": {
+			          "Target": {
+			            "Entity": "fato_mtr_residuo.mar_nome_embarque"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_mtr_residuo"
+			            },
+			            "Object": {
+			              "Role": "fato_mtr_residuo.mar_nome_embarque"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_mtr_residuos_have_mar_nome_embarques"
+			        }
+			      ]
+			    },
+			    "fato_mtr_residuo_has_mar_classe_risco": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_mtr_residuo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_mtr_residuo": {
+			          "Target": {
+			            "Entity": "fato_mtr_residuo"
+			          }
+			        },
+			        "fato_mtr_residuo.mar_classe_risco": {
+			          "Target": {
+			            "Entity": "fato_mtr_residuo.mar_classe_risco"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_mtr_residuo"
+			            },
+			            "Object": {
+			              "Role": "fato_mtr_residuo.mar_classe_risco"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_mtr_residuos_have_mar_classe_riscos"
+			        }
+			      ]
+			    },
+			    "fato_mtr_residuo_has_mar_numero_ONU": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_mtr_residuo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_mtr_residuo": {
+			          "Target": {
+			            "Entity": "fato_mtr_residuo"
+			          }
+			        },
+			        "fato_mtr_residuo.mar_numero_ONU": {
+			          "Target": {
+			            "Entity": "fato_mtr_residuo.mar_numero_ONU"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_mtr_residuo"
+			            },
+			            "Object": {
+			              "Role": "fato_mtr_residuo.mar_numero_ONU"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_mtr_residuos_have_mar_numero_ONUs"
+			        }
+			      ]
+			    },
+			    "fato_mtr_residuo_has_mar_densidade": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_mtr_residuo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_mtr_residuo": {
+			          "Target": {
+			            "Entity": "fato_mtr_residuo"
+			          }
+			        },
+			        "fato_mtr_residuo.mar_densidade": {
+			          "Target": {
+			            "Entity": "fato_mtr_residuo.mar_densidade"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_mtr_residuo"
+			            },
+			            "Object": {
+			              "Role": "fato_mtr_residuo.mar_densidade"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_mtr_residuos_have_mar_densidades"
+			        }
+			      ]
+			    },
+			    "fato_mtr_residuo_has_mar_quantidade_recebida": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_mtr_residuo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_mtr_residuo": {
+			          "Target": {
+			            "Entity": "fato_mtr_residuo"
+			          }
+			        },
+			        "fato_mtr_residuo.mar_quantidade_recebida": {
+			          "Target": {
+			            "Entity": "fato_mtr_residuo.mar_quantidade_recebida"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_mtr_residuo"
+			            },
+			            "Object": {
+			              "Role": "fato_mtr_residuo.mar_quantidade_recebida"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_mtr_residuos_have_mar_quantidade_recebidas"
+			        }
+			      ]
+			    },
+			    "fato_mtr_residuo_has_mar_quantidade": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_mtr_residuo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_mtr_residuo": {
+			          "Target": {
+			            "Entity": "fato_mtr_residuo"
+			          }
+			        },
+			        "fato_mtr_residuo.mar_quantidade": {
+			          "Target": {
+			            "Entity": "fato_mtr_residuo.mar_quantidade"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_mtr_residuo"
+			            },
+			            "Object": {
+			              "Role": "fato_mtr_residuo.mar_quantidade"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_mtr_residuos_have_mar_quantidades"
+			        }
+			      ]
+			    },
+			    "fato_mtr_has_man_justificativa_cancelamento": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_mtr"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_mtr": {
+			          "Target": {
+			            "Entity": "fato_mtr"
+			          }
+			        },
+			        "fato_mtr.man_justificativa_cancelamento": {
+			          "Target": {
+			            "Entity": "fato_mtr.man_justificativa_cancelamento"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_mtr"
+			            },
+			            "Object": {
+			              "Role": "fato_mtr.man_justificativa_cancelamento"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_mtr_have_man_justificativa_cancelamentos"
+			        }
+			      ]
+			    },
+			    "fato_mtr_has_nome_responsavel": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_mtr"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_mtr": {
+			          "Target": {
+			            "Entity": "fato_mtr"
+			          }
+			        },
+			        "fato_mtr.nome_responsavel": {
+			          "Target": {
+			            "Entity": "fato_mtr.nome_responsavel"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_mtr"
+			            },
+			            "Object": {
+			              "Role": "fato_mtr.nome_responsavel"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_mtr_have_nome_responsavels"
+			        }
+			      ]
+			    },
+			    "fato_mtr_has_placa_veiculo": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_mtr"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_mtr": {
+			          "Target": {
+			            "Entity": "fato_mtr"
+			          }
+			        },
+			        "fato_mtr.placa_veiculo": {
+			          "Target": {
+			            "Entity": "fato_mtr.placa_veiculo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_mtr"
+			            },
+			            "Object": {
+			              "Role": "fato_mtr.placa_veiculo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_mtr_have_placa_veiculos"
+			        }
+			      ]
+			    },
+			    "fato_mtr_has_nome_motorista": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_mtr"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_mtr": {
+			          "Target": {
+			            "Entity": "fato_mtr"
+			          }
+			        },
+			        "fato_mtr.nome_motorista": {
+			          "Target": {
+			            "Entity": "fato_mtr.nome_motorista"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_mtr"
+			            },
+			            "Object": {
+			              "Role": "fato_mtr.nome_motorista"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_mtr_have_nome_motoristas"
+			        }
+			      ]
+			    },
+			    "fato_mtr_has_possui_armazenador_temporario": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_mtr"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_mtr": {
+			          "Target": {
+			            "Entity": "fato_mtr"
+			          }
+			        },
+			        "fato_mtr.possui_armazenador_temporario": {
+			          "Target": {
+			            "Entity": "fato_mtr.possui_armazenador_temporario"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_mtr"
+			            },
+			            "Object": {
+			              "Role": "fato_mtr.possui_armazenador_temporario"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_mtr_have_possui_armazenador_temporarios"
+			        }
+			      ]
+			    },
+			    "fato_mtr_has_par_codigo_armazenador": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_mtr"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_mtr": {
+			          "Target": {
+			            "Entity": "fato_mtr"
+			          }
+			        },
+			        "fato_mtr.par_codigo_armazenador": {
+			          "Target": {
+			            "Entity": "fato_mtr.par_codigo_armazenador"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_mtr"
+			            },
+			            "Object": {
+			              "Role": "fato_mtr.par_codigo_armazenador"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_mtr_have_par_codigo_armazenadors"
+			        }
+			      ]
+			    },
+			    "fato_mtr_has_par_codigo_destinador": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_mtr"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_mtr": {
+			          "Target": {
+			            "Entity": "fato_mtr"
+			          }
+			        },
+			        "fato_mtr.par_codigo_destinador": {
+			          "Target": {
+			            "Entity": "fato_mtr.par_codigo_destinador"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_mtr"
+			            },
+			            "Object": {
+			              "Role": "fato_mtr.par_codigo_destinador"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_mtr_have_par_codigo_destinadors"
+			        }
+			      ]
+			    },
+			    "fato_mtr_has_par_codigo_transportador": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_mtr"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_mtr": {
+			          "Target": {
+			            "Entity": "fato_mtr"
+			          }
+			        },
+			        "fato_mtr.par_codigo_transportador": {
+			          "Target": {
+			            "Entity": "fato_mtr.par_codigo_transportador"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_mtr"
+			            },
+			            "Object": {
+			              "Role": "fato_mtr.par_codigo_transportador"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_mtr_have_par_codigo_transportadors"
+			        }
+			      ]
+			    },
+			    "fato_mtr_has_dias_em_transito": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_mtr"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_mtr": {
+			          "Target": {
+			            "Entity": "fato_mtr"
+			          }
+			        },
+			        "fato_mtr.dias_em_transito": {
+			          "Target": {
+			            "Entity": "fato_mtr.dias_em_transito"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_mtr"
+			            },
+			            "Object": {
+			              "Role": "fato_mtr.dias_em_transito"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_mtr_have_dias_em_transitos"
+			        }
+			      ]
+			    },
+			    "fato_mtr_has_data_recebimento": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_mtr"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_mtr": {
+			          "Target": {
+			            "Entity": "fato_mtr"
+			          }
+			        },
+			        "fato_mtr.data_recebimento": {
+			          "Target": {
+			            "Entity": "fato_mtr.data_recebimento"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_mtr"
+			            },
+			            "Object": {
+			              "Role": "fato_mtr.data_recebimento"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_mtr_have_data_recebimentos"
+			        }
+			      ]
+			    },
+			    "fato_mtr_has_data_expedicao": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_mtr"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_mtr": {
+			          "Target": {
+			            "Entity": "fato_mtr"
+			          }
+			        },
+			        "fato_mtr.data_expedicao": {
+			          "Target": {
+			            "Entity": "fato_mtr.data_expedicao"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_mtr"
+			            },
+			            "Object": {
+			              "Role": "fato_mtr.data_expedicao"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_mtr_have_data_expedicaos"
+			        }
+			      ]
+			    },
+			    "fato_mtr_has_seu_codigo": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_mtr"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_mtr": {
+			          "Target": {
+			            "Entity": "fato_mtr"
+			          }
+			        },
+			        "fato_mtr.seu_codigo": {
+			          "Target": {
+			            "Entity": "fato_mtr.seu_codigo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_mtr"
+			            },
+			            "Object": {
+			              "Role": "fato_mtr.seu_codigo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_mtr_have_seu_codigos"
+			        }
+			      ]
+			    },
+			    "fato_mtr_has_man_numero": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_mtr"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_mtr": {
+			          "Target": {
+			            "Entity": "fato_mtr"
+			          }
+			        },
+			        "fato_mtr.man_numero": {
+			          "Target": {
+			            "Entity": "fato_mtr.man_numero"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_mtr"
+			            },
+			            "Object": {
+			              "Role": "fato_mtr.man_numero"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_mtr_have_man_numeros"
+			        }
+			      ]
+			    },
+			    "dim_unidade_has_uni_sigla": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_unidade"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_unidade": {
+			          "Target": {
+			            "Entity": "dim_unidade"
+			          }
+			        },
+			        "dim_unidade.uni_sigla": {
+			          "Target": {
+			            "Entity": "dim_unidade.uni_sigla"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_unidade"
+			            },
+			            "Object": {
+			              "Role": "dim_unidade.uni_sigla"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_unidades_have_uni_siglas"
+			        }
+			      ]
+			    },
+			    "dim_unidade_has_uni_descricao": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_unidade"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_unidade": {
+			          "Target": {
+			            "Entity": "dim_unidade"
+			          }
+			        },
+			        "dim_unidade.uni_descricao": {
+			          "Target": {
+			            "Entity": "dim_unidade.uni_descricao"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_unidade"
+			            },
+			            "Object": {
+			              "Role": "dim_unidade.uni_descricao"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_unidades_have_uni_descricaos"
+			        }
+			      ]
+			    },
+			    "dim_unidade_has_uni_codigo": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_unidade"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_unidade": {
+			          "Target": {
+			            "Entity": "dim_unidade"
+			          }
+			        },
+			        "dim_unidade.uni_codigo": {
+			          "Target": {
+			            "Entity": "dim_unidade.uni_codigo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_unidade"
+			            },
+			            "Object": {
+			              "Role": "dim_unidade.uni_codigo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_unidades_have_uni_codigos"
+			        }
+			      ]
+			    },
+			    "dim_tratamento_has_destinacao_final": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_tratamento"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_tratamento": {
+			          "Target": {
+			            "Entity": "dim_tratamento"
+			          }
+			        },
+			        "dim_tratamento.destinacao_final": {
+			          "Target": {
+			            "Entity": "dim_tratamento.destinacao_final"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_tratamento"
+			            },
+			            "Object": {
+			              "Role": "dim_tratamento.destinacao_final"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_tratamentos_have_destinacao_finals"
+			        }
+			      ]
+			    },
+			    "dim_tratamento_has_tra_descricao": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_tratamento"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_tratamento": {
+			          "Target": {
+			            "Entity": "dim_tratamento"
+			          }
+			        },
+			        "dim_tratamento.tra_descricao": {
+			          "Target": {
+			            "Entity": "dim_tratamento.tra_descricao"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_tratamento"
+			            },
+			            "Object": {
+			              "Role": "dim_tratamento.tra_descricao"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_tratamentos_have_tra_descricaos"
+			        }
+			      ]
+			    },
+			    "dim_tratamento_has_tra_codigo": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_tratamento"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_tratamento": {
+			          "Target": {
+			            "Entity": "dim_tratamento"
+			          }
+			        },
+			        "dim_tratamento.tra_codigo": {
+			          "Target": {
+			            "Entity": "dim_tratamento.tra_codigo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_tratamento"
+			            },
+			            "Object": {
+			              "Role": "dim_tratamento.tra_codigo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_tratamentos_have_tra_codigos"
+			        }
+			      ]
+			    },
+			    "dim_situacao_has_sim_descricao": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_situacao"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_situacao": {
+			          "Target": {
+			            "Entity": "dim_situacao"
+			          }
+			        },
+			        "dim_situacao.sim_descricao": {
+			          "Target": {
+			            "Entity": "dim_situacao.sim_descricao"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_situacao"
+			            },
+			            "Object": {
+			              "Role": "dim_situacao.sim_descricao"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_situacaos_have_sim_descricaos"
+			        }
+			      ]
+			    },
+			    "dim_situacao_has_sim_codigo": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_situacao"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_situacao": {
+			          "Target": {
+			            "Entity": "dim_situacao"
+			          }
+			        },
+			        "dim_situacao.sim_codigo": {
+			          "Target": {
+			            "Entity": "dim_situacao.sim_codigo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_situacao"
+			            },
+			            "Object": {
+			              "Role": "dim_situacao.sim_codigo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_situacaos_have_sim_codigos"
+			        }
+			      ]
+			    },
+			    "dim_residuo_has_perigoso": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_residuo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_residuo": {
+			          "Target": {
+			            "Entity": "dim_residuo"
+			          }
+			        },
+			        "dim_residuo.perigoso": {
+			          "Target": {
+			            "Entity": "dim_residuo.perigoso"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_residuo"
+			            },
+			            "Object": {
+			              "Role": "dim_residuo.perigoso"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_residuos_have_perigosos"
+			        }
+			      ]
+			    },
+			    "dim_residuo_has_categoria": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_residuo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_residuo": {
+			          "Target": {
+			            "Entity": "dim_residuo"
+			          }
+			        },
+			        "dim_residuo.categoria": {
+			          "Target": {
+			            "Entity": "dim_residuo.categoria"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_residuo"
+			            },
+			            "Object": {
+			              "Role": "dim_residuo.categoria"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_residuos_have_categorias"
+			        }
+			      ]
+			    },
+			    "dim_residuo_has_res_descricao": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_residuo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_residuo": {
+			          "Target": {
+			            "Entity": "dim_residuo"
+			          }
+			        },
+			        "dim_residuo.res_descricao": {
+			          "Target": {
+			            "Entity": "dim_residuo.res_descricao"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_residuo"
+			            },
+			            "Object": {
+			              "Role": "dim_residuo.res_descricao"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_residuos_have_res_descricaos"
+			        }
+			      ]
+			    },
+			    "dim_residuo_has_res_codigo_ibama": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_residuo"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_residuo": {
+			          "Target": {
+			            "Entity": "dim_residuo"
+			          }
+			        },
+			        "dim_residuo.res_codigo_ibama": {
+			          "Target": {
+			            "Entity": "dim_residuo.res_codigo_ibama"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_residuo"
+			            },
+			            "Object": {
+			              "Role": "dim_residuo.res_codigo_ibama"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_residuos_have_res_codigo_ibamas"
+			        }
+			      ]
+			    },
+			    "dim_parceiro_has_uf": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_parceiro"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_parceiro": {
+			          "Target": {
+			            "Entity": "dim_parceiro"
+			          }
+			        },
+			        "dim_parceiro.uf": {
+			          "Target": {
+			            "Entity": "dim_parceiro.uf"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_parceiro"
+			            },
+			            "Object": {
+			              "Role": "dim_parceiro.uf"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_parceiros_have_ufs"
+			        }
+			      ]
+			    },
+			    "dim_parceiro_has_longitude": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_parceiro"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_parceiro": {
+			          "Target": {
+			            "Entity": "dim_parceiro"
+			          }
+			        },
+			        "dim_parceiro.longitude": {
+			          "Target": {
+			            "Entity": "dim_parceiro.longitude"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_parceiro"
+			            },
+			            "Object": {
+			              "Role": "dim_parceiro.longitude"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_parceiros_have_longitudes"
+			        }
+			      ]
+			    },
+			    "dim_parceiro_has_latitude": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_parceiro"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_parceiro": {
+			          "Target": {
+			            "Entity": "dim_parceiro"
+			          }
+			        },
+			        "dim_parceiro.latitude": {
+			          "Target": {
+			            "Entity": "dim_parceiro.latitude"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_parceiro"
+			            },
+			            "Object": {
+			              "Role": "dim_parceiro.latitude"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_parceiros_have_latitudes"
+			        }
+			      ]
+			    },
+			    "dim_parceiro_has_municipio": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_parceiro"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_parceiro": {
+			          "Target": {
+			            "Entity": "dim_parceiro"
+			          }
+			        },
+			        "dim_parceiro.municipio": {
+			          "Target": {
+			            "Entity": "dim_parceiro.municipio"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_parceiro"
+			            },
+			            "Object": {
+			              "Role": "dim_parceiro.municipio"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_parceiros_have_municipios"
+			        }
+			      ]
+			    },
+			    "dim_parceiro_has_tipo_parceiro": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_parceiro"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_parceiro": {
+			          "Target": {
+			            "Entity": "dim_parceiro"
+			          }
+			        },
+			        "dim_parceiro.tipo_parceiro": {
+			          "Target": {
+			            "Entity": "dim_parceiro.tipo_parceiro"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_parceiro"
+			            },
+			            "Object": {
+			              "Role": "dim_parceiro.tipo_parceiro"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_parceiros_have_tipo_parceiros"
+			        }
+			      ]
+			    },
+			    "dim_parceiro_has_par_cnpj": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_parceiro"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_parceiro": {
+			          "Target": {
+			            "Entity": "dim_parceiro"
+			          }
+			        },
+			        "dim_parceiro.par_cnpj": {
+			          "Target": {
+			            "Entity": "dim_parceiro.par_cnpj"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_parceiro"
+			            },
+			            "Object": {
+			              "Role": "dim_parceiro.par_cnpj"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_parceiros_have_par_cnpjs"
+			        }
+			      ]
+			    },
+			    "dim_parceiro_has_par_descricao": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_parceiro"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_parceiro": {
+			          "Target": {
+			            "Entity": "dim_parceiro"
+			          }
+			        },
+			        "dim_parceiro.par_descricao": {
+			          "Target": {
+			            "Entity": "dim_parceiro.par_descricao"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_parceiro"
+			            },
+			            "Object": {
+			              "Role": "dim_parceiro.par_descricao"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_parceiros_have_par_descricaos"
+			        }
+			      ]
+			    },
+			    "dim_parceiro_has_par_codigo": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_parceiro"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_parceiro": {
+			          "Target": {
+			            "Entity": "dim_parceiro"
+			          }
+			        },
+			        "dim_parceiro.par_codigo": {
+			          "Target": {
+			            "Entity": "dim_parceiro.par_codigo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_parceiro"
+			            },
+			            "Object": {
+			              "Role": "dim_parceiro.par_codigo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_parceiros_have_par_codigos"
+			        }
+			      ]
+			    },
+			    "dim_grupo_embalagem_has_gre_descricao": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_grupo_embalagem"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_grupo_embalagem": {
+			          "Target": {
+			            "Entity": "dim_grupo_embalagem"
+			          }
+			        },
+			        "dim_grupo_embalagem.gre_descricao": {
+			          "Target": {
+			            "Entity": "dim_grupo_embalagem.gre_descricao"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_grupo_embalagem"
+			            },
+			            "Object": {
+			              "Role": "dim_grupo_embalagem.gre_descricao"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_grupo_embalagems_have_gre_descricaos"
+			        }
+			      ]
+			    },
+			    "dim_grupo_embalagem_has_gre_codigo": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_grupo_embalagem"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_grupo_embalagem": {
+			          "Target": {
+			            "Entity": "dim_grupo_embalagem"
+			          }
+			        },
+			        "dim_grupo_embalagem.gre_codigo": {
+			          "Target": {
+			            "Entity": "dim_grupo_embalagem.gre_codigo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_grupo_embalagem"
+			            },
+			            "Object": {
+			              "Role": "dim_grupo_embalagem.gre_codigo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_grupo_embalagems_have_gre_codigos"
+			        }
+			      ]
+			    },
+			    "dim_estado_fisico_has_tie_descricao": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_estado_fisico"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_estado_fisico": {
+			          "Target": {
+			            "Entity": "dim_estado_fisico"
+			          }
+			        },
+			        "dim_estado_fisico.tie_descricao": {
+			          "Target": {
+			            "Entity": "dim_estado_fisico.tie_descricao"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_estado_fisico"
+			            },
+			            "Object": {
+			              "Role": "dim_estado_fisico.tie_descricao"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_estado_fisicos_have_tie_descricaos"
+			        }
+			      ]
+			    },
+			    "dim_estado_fisico_has_tie_codigo": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_estado_fisico"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_estado_fisico": {
+			          "Target": {
+			            "Entity": "dim_estado_fisico"
+			          }
+			        },
+			        "dim_estado_fisico.tie_codigo": {
+			          "Target": {
+			            "Entity": "dim_estado_fisico.tie_codigo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_estado_fisico"
+			            },
+			            "Object": {
+			              "Role": "dim_estado_fisico.tie_codigo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_estado_fisicos_have_tie_codigos"
+			        }
+			      ]
+			    },
+			    "dim_classe_has_cla_descricao": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_classe"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_classe": {
+			          "Target": {
+			            "Entity": "dim_classe"
+			          }
+			        },
+			        "dim_classe.cla_descricao": {
+			          "Target": {
+			            "Entity": "dim_classe.cla_descricao"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_classe"
+			            },
+			            "Object": {
+			              "Role": "dim_classe.cla_descricao"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_classes_have_cla_descricaos"
+			        }
+			      ]
+			    },
+			    "dim_classe_has_cla_codigo": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_classe"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_classe": {
+			          "Target": {
+			            "Entity": "dim_classe"
+			          }
+			        },
+			        "dim_classe.cla_codigo": {
+			          "Target": {
+			            "Entity": "dim_classe.cla_codigo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_classe"
+			            },
+			            "Object": {
+			              "Role": "dim_classe.cla_codigo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_classes_have_cla_codigos"
+			        }
+			      ]
+			    },
+			    "dim_calendario_has_semana": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_calendario"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_calendario": {
+			          "Target": {
+			            "Entity": "dim_calendario"
+			          }
+			        },
+			        "dim_calendario.semana": {
+			          "Target": {
+			            "Entity": "dim_calendario.semana"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_calendario"
+			            },
+			            "Object": {
+			              "Role": "dim_calendario.semana"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_calendarios_have_semanas"
+			        }
+			      ]
+			    },
+			    "dim_calendario_has_trimestre": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_calendario"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_calendario": {
+			          "Target": {
+			            "Entity": "dim_calendario"
+			          }
+			        },
+			        "dim_calendario.trimestre": {
+			          "Target": {
+			            "Entity": "dim_calendario.trimestre"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_calendario"
+			            },
+			            "Object": {
+			              "Role": "dim_calendario.trimestre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_calendarios_have_trimestres"
+			        }
+			      ]
+			    },
+			    "dim_calendario_has_ano_me": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_calendario"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_calendario": {
+			          "Target": {
+			            "Entity": "dim_calendario"
+			          }
+			        },
+			        "dim_calendario.ano_me": {
+			          "Target": {
+			            "Entity": "dim_calendario.ano_me"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_calendario"
+			            },
+			            "Object": {
+			              "Role": "dim_calendario.ano_me"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_calendarios_have_ano_me"
+			        }
+			      ]
+			    },
+			    "dim_calendario_has_nome_me": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_calendario"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_calendario": {
+			          "Target": {
+			            "Entity": "dim_calendario"
+			          }
+			        },
+			        "dim_calendario.nome_me": {
+			          "Target": {
+			            "Entity": "dim_calendario.nome_me"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_calendario"
+			            },
+			            "Object": {
+			              "Role": "dim_calendario.nome_me"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_calendarios_have_nome_me"
+			        }
+			      ]
+			    },
+			    "dim_calendario_has_me": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_calendario"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_calendario": {
+			          "Target": {
+			            "Entity": "dim_calendario"
+			          }
+			        },
+			        "dim_calendario.me": {
+			          "Target": {
+			            "Entity": "dim_calendario.me"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_calendario"
+			            },
+			            "Object": {
+			              "Role": "dim_calendario.me"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_calendarios_have_me"
+			        }
+			      ]
+			    },
+			    "dim_calendario_has_ano": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_calendario"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_calendario": {
+			          "Target": {
+			            "Entity": "dim_calendario"
+			          }
+			        },
+			        "dim_calendario.ano": {
+			          "Target": {
+			            "Entity": "dim_calendario.ano"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_calendario"
+			            },
+			            "Object": {
+			              "Role": "dim_calendario.ano"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_calendarios_have_anos"
+			        }
+			      ]
+			    },
+			    "dim_calendario_has_data": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_calendario"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_calendario": {
+			          "Target": {
+			            "Entity": "dim_calendario"
+			          }
+			        },
+			        "dim_calendario.data": {
+			          "Target": {
+			            "Entity": "dim_calendario.data"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_calendario"
+			            },
+			            "Object": {
+			              "Role": "dim_calendario.data"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_calendarios_have_data"
+			        }
+			      ]
+			    },
+			    "dim_acondicionamento_has_tia_descricao": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_acondicionamento"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_acondicionamento": {
+			          "Target": {
+			            "Entity": "dim_acondicionamento"
+			          }
+			        },
+			        "dim_acondicionamento.tia_descricao": {
+			          "Target": {
+			            "Entity": "dim_acondicionamento.tia_descricao"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_acondicionamento"
+			            },
+			            "Object": {
+			              "Role": "dim_acondicionamento.tia_descricao"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_acondicionamentos_have_tia_descricaos"
+			        }
+			      ]
+			    },
+			    "dim_acondicionamento_has_tia_codigo": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_acondicionamento"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_acondicionamento": {
+			          "Target": {
+			            "Entity": "dim_acondicionamento"
+			          }
+			        },
+			        "dim_acondicionamento.tia_codigo": {
+			          "Target": {
+			            "Entity": "dim_acondicionamento.tia_codigo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_acondicionamento"
+			            },
+			            "Object": {
+			              "Role": "dim_acondicionamento.tia_codigo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_acondicionamentos_have_tia_codigos"
+			        }
+			      ]
+			    }
+			  },
+			  "Agents": {
+			    "Internal": {
+			      "Version": "1.1.0"
+			    }
+			  }
+			}
+		contentType: json
+

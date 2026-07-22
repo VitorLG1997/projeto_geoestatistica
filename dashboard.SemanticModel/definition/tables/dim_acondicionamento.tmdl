@@ -1,0 +1,26 @@
+table dim_acondicionamento
+	lineageTag: 058c3d2b-e159-46df-97d0-b83268a1189d
+
+	column tiaCodigo
+		dataType: int64
+		formatString: 0
+		lineageTag: 45580751-75ec-475e-9e88-caa6d58ca33f
+		summarizeBy: none
+		sourceColumn: tiaCodigo
+
+	column tiaDescricao
+		dataType: string
+		lineageTag: 2ebe18d3-3fff-4440-955b-8b8ca5490e90
+		summarizeBy: none
+		sourceColumn: tiaDescricao
+
+	partition dim_acondicionamento = m
+		mode: import
+		source =
+				let
+					Origem = Csv.Document(File.Contents("C:\Users\Lucas\Documents\Projects\pos_vitor\data\dim_acondicionamento.csv"),[Delimiter=";", Columns=2, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+					Cabecalhos = Table.PromoteHeaders(Origem, [PromoteAllScalars=true]),
+					Tipos = Table.TransformColumnTypes(Cabecalhos,{{"tiaCodigo", Int64.Type}, {"tiaDescricao", type text}}, "pt-BR")
+				in
+					Tipos
+

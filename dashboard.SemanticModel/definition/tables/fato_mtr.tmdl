@@ -1,0 +1,121 @@
+table fato_mtr
+	lineageTag: 7b8d6fd9-e2d9-4fa7-a199-3aa0e70b8e8a
+
+	column manNumero
+		dataType: int64
+		formatString: 0
+		lineageTag: d1815c28-3304-4cfa-828e-a642dcd34966
+		summarizeBy: none
+		sourceColumn: manNumero
+
+	column seuCodigo
+		dataType: string
+		lineageTag: 9b5a5cd3-ef5c-4b62-9fa3-33822ecb100e
+		summarizeBy: none
+		sourceColumn: seuCodigo
+
+	column dataExpedicao
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: 31c706c8-74f9-40e0-8027-bb20f980471e
+		summarizeBy: none
+		sourceColumn: dataExpedicao
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column dataRecebimento
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 9ffb2fa2-6638-4f89-87d9-95790c416275
+		summarizeBy: none
+		sourceColumn: dataRecebimento
+
+	column diasEmTransito
+		dataType: double
+		formatString: 0.0
+		lineageTag: 8ad001ce-f3b4-4cdb-8b45-b051a7230dda
+		summarizeBy: none
+		sourceColumn: diasEmTransito
+
+	column parCodigoGerador
+		dataType: int64
+		formatString: 0
+		lineageTag: cb7a386f-c6ec-492f-a58c-26cb5ba25005
+		summarizeBy: none
+		sourceColumn: parCodigoGerador
+
+	column parCodigoTransportador
+		dataType: int64
+		formatString: 0
+		lineageTag: 34f697db-af9e-40c3-9a58-8ceae6dcb7e0
+		summarizeBy: none
+		sourceColumn: parCodigoTransportador
+
+	column parCodigoDestinador
+		dataType: int64
+		formatString: 0
+		lineageTag: 2c06b545-d21b-4b22-b349-0dd1a396d17d
+		summarizeBy: none
+		sourceColumn: parCodigoDestinador
+
+	column parCodigoArmazenador
+		dataType: int64
+		formatString: 0
+		lineageTag: 44ebd218-7745-4e1b-8fed-2014ec74ab73
+		summarizeBy: none
+		sourceColumn: parCodigoArmazenador
+
+	column possuiArmazenadorTemporario
+		dataType: string
+		lineageTag: d524c770-9a69-42a1-813d-e4c089126ee0
+		summarizeBy: none
+		sourceColumn: possuiArmazenadorTemporario
+
+	column simCodigo
+		dataType: int64
+		formatString: 0
+		lineageTag: 6f3ce747-6a8c-4c29-bcdc-3ce632643c19
+		summarizeBy: none
+		sourceColumn: simCodigo
+
+	column nomeMotorista
+		dataType: string
+		lineageTag: 388d41ca-1f7d-4b25-980d-ded2be4af757
+		summarizeBy: none
+		sourceColumn: nomeMotorista
+
+	column placaVeiculo
+		dataType: string
+		lineageTag: ee994c3b-deb5-4072-b0db-f1216e35ebf1
+		summarizeBy: none
+		sourceColumn: placaVeiculo
+
+	column nomeResponsavel
+		dataType: string
+		lineageTag: c579667e-3802-47d6-9e5f-6640105c2a08
+		summarizeBy: none
+		sourceColumn: nomeResponsavel
+
+	column manJustificativaCancelamento
+		dataType: string
+		lineageTag: 32ab7757-0f6f-4248-bbe6-36bc210e8d43
+		summarizeBy: none
+		sourceColumn: manJustificativaCancelamento
+
+	partition fato_mtr = m
+		mode: import
+		source =
+				let
+					Origem = Csv.Document(File.Contents("C:\Users\Lucas\Documents\Projects\pos_vitor\data\fato_mtr.csv"),[Delimiter=";", Columns=15, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+					Cabecalhos = Table.PromoteHeaders(Origem, [PromoteAllScalars=true]),
+					Tipos = Table.TransformColumnTypes(Cabecalhos,{
+						{"manNumero", Int64.Type}, {"seuCodigo", type text}, {"dataExpedicao", type datetime}, {"dataRecebimento", type datetime},
+						{"diasEmTransito", type number}, {"parCodigoGerador", Int64.Type}, {"parCodigoTransportador", Int64.Type},
+						{"parCodigoDestinador", Int64.Type}, {"parCodigoArmazenador", Int64.Type}, {"possuiArmazenadorTemporario", type text},
+						{"simCodigo", Int64.Type}, {"nomeMotorista", type text}, {"placaVeiculo", type text}, {"nomeResponsavel", type text},
+						{"manJustificativaCancelamento", type text}
+					}, "pt-BR"),
+					DataTruncada = Table.TransformColumns(Tipos, {{"dataExpedicao", DateTime.Date, type date}})
+				in
+					DataTruncada
+

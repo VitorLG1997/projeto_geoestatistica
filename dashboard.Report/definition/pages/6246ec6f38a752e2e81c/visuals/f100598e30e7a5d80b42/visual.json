@@ -1,0 +1,122 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
+  "name": "f100598e30e7a5d80b42",
+  "position": {
+    "x": 741.03092783505156,
+    "y": 368.659793814433,
+    "z": 6000,
+    "height": 351.340206185567,
+    "width": 538.76288659793818,
+    "tabOrder": 6000
+  },
+  "visual": {
+    "visualType": "clusteredBarChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_classe"
+                    }
+                  },
+                  "Property": "claDescricao"
+                }
+              },
+              "queryRef": "dim_classe.claDescricao",
+              "nativeQueryRef": "claDescricao",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "Massa Expedida (t)"
+                }
+              },
+              "queryRef": "_Medidas.Massa Expedida (t)",
+              "nativeQueryRef": "Massa Expedida (t)"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "_Medidas"
+                  }
+                },
+                "Property": "Massa Expedida (t)"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Massa Expedida por Destinação Final'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "c3113aae2c7c90128ce2",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dim_classe"
+              }
+            },
+            "Property": "claDescricao"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "43a2e71a42463a333030",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Medidas"
+              }
+            },
+            "Property": "Massa Expedida (t)"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

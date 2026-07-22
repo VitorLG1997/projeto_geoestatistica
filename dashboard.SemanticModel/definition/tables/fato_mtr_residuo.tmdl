@@ -1,0 +1,145 @@
+table fato_mtr_residuo
+	lineageTag: a165844a-f759-470f-8f70-16424d3f57c7
+
+	column manNumero
+		dataType: int64
+		formatString: 0
+		lineageTag: c4f15df7-cee1-4e46-8804-24651e097595
+		summarizeBy: none
+		sourceColumn: manNumero
+
+	column resCodigoIbama
+		dataType: string
+		lineageTag: 9b4b85b7-2c86-4659-9933-2997ada5b8d3
+		summarizeBy: none
+		sourceColumn: resCodigoIbama
+
+	column claCodigo
+		dataType: int64
+		formatString: 0
+		lineageTag: bf26abe8-07db-43f0-ac6e-a2b008811a5a
+		summarizeBy: none
+		sourceColumn: claCodigo
+
+	column uniCodigo
+		dataType: int64
+		formatString: 0
+		lineageTag: 3a5ab30b-9546-401b-9c9b-5af7750a6708
+		summarizeBy: none
+		sourceColumn: uniCodigo
+
+	column tieCodigo
+		dataType: int64
+		formatString: 0
+		lineageTag: 7933367e-e541-47c2-884b-1496ea518755
+		summarizeBy: none
+		sourceColumn: tieCodigo
+
+	column tiaCodigo
+		dataType: int64
+		formatString: 0
+		lineageTag: 0fccec18-03bf-4d37-8603-fd7c9d46639f
+		summarizeBy: none
+		sourceColumn: tiaCodigo
+
+	column traCodigo
+		dataType: int64
+		formatString: 0
+		lineageTag: 5ee0760b-9e1b-4de1-b39d-e37b699b7015
+		summarizeBy: none
+		sourceColumn: traCodigo
+
+	column marQuantidade
+		dataType: double
+		formatString: 0.00
+		lineageTag: 13b02e69-cc82-4b00-97ac-8bb1ac4df948
+		summarizeBy: none
+		sourceColumn: marQuantidade
+
+	column marQuantidadeRecebida
+		dataType: double
+		formatString: 0.00
+		lineageTag: 1d913f97-bfb4-4848-bc11-ce1366f2d835
+		summarizeBy: none
+		sourceColumn: marQuantidadeRecebida
+
+	column marDensidade
+		dataType: double
+		formatString: 0.00
+		lineageTag: 44d98032-5728-49de-943a-7093e93d4e8d
+		summarizeBy: none
+		sourceColumn: marDensidade
+
+	column marNumeroONU
+		dataType: string
+		lineageTag: 36c24da6-e363-4b1e-b4b8-f120baa58d08
+		summarizeBy: none
+		sourceColumn: marNumeroONU
+
+	column marClasseRisco
+		dataType: string
+		lineageTag: ffe3f64f-75f7-4c5b-b13f-23587c3c1b0c
+		summarizeBy: none
+		sourceColumn: marClasseRisco
+
+	column marNomeEmbarque
+		dataType: string
+		lineageTag: 5da87ff1-ab0e-48db-9605-12244d9c20cb
+		summarizeBy: none
+		sourceColumn: marNomeEmbarque
+
+	column greCodigo
+		dataType: int64
+		formatString: 0
+		lineageTag: 8d2faa99-f9ec-4d25-8829-8c0cb1e8863a
+		summarizeBy: none
+		sourceColumn: greCodigo
+
+	column marJustificativa
+		dataType: string
+		lineageTag: c09cdff5-4129-4cbc-a983-afe72ae098c9
+		summarizeBy: none
+		sourceColumn: marJustificativa
+
+	column residuoPerigoso
+		dataType: string
+		lineageTag: ef471f68-ef44-490c-8121-3fe4aaa619c5
+		summarizeBy: none
+		sourceColumn: residuoPerigoso
+
+	column quantidadeTon
+		dataType: double
+		formatString: 0.0000
+		lineageTag: ecbbd40f-11b1-48dc-bb41-01e2a4265a05
+		summarizeBy: none
+		sourceColumn: quantidadeTon
+
+	column quantidadeRecebidaTon
+		dataType: double
+		formatString: 0.0000
+		lineageTag: b514b20f-f117-4be8-a283-677c5336d98a
+		summarizeBy: none
+		sourceColumn: quantidadeRecebidaTon
+
+	column temDivergencia
+		dataType: string
+		lineageTag: 65aa83eb-5829-452a-a606-bf6a2ce8d84d
+		summarizeBy: none
+		sourceColumn: temDivergencia
+
+	partition fato_mtr_residuo = m
+		mode: import
+		source =
+				let
+					Origem = Csv.Document(File.Contents("C:\Users\Lucas\Documents\Projects\pos_vitor\data\fato_mtr_residuo.csv"),[Delimiter=";", Columns=19, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+					Cabecalhos = Table.PromoteHeaders(Origem, [PromoteAllScalars=true]),
+					Tipos = Table.TransformColumnTypes(Cabecalhos,{
+						{"manNumero", Int64.Type}, {"resCodigoIbama", type text}, {"claCodigo", Int64.Type}, {"uniCodigo", Int64.Type},
+						{"tieCodigo", Int64.Type}, {"tiaCodigo", Int64.Type}, {"traCodigo", Int64.Type}, {"marQuantidade", type number},
+						{"marQuantidadeRecebida", type number}, {"marDensidade", type number}, {"marNumeroONU", type text},
+						{"marClasseRisco", type text}, {"marNomeEmbarque", type text}, {"greCodigo", Int64.Type}, {"marJustificativa", type text},
+						{"residuoPerigoso", type text}, {"quantidadeTon", type number}, {"quantidadeRecebidaTon", type number}, {"temDivergencia", type text}
+					}, "pt-BR")
+				in
+					Tipos
+

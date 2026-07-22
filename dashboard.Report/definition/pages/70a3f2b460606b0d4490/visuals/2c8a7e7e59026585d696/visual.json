@@ -1,0 +1,74 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
+  "name": "2c8a7e7e59026585d696",
+  "position": {
+    "x": 914.84536082474222,
+    "y": 273.40206185567007,
+    "z": 2001,
+    "height": 314.84536082474227,
+    "width": 364.94845360824741,
+    "tabOrder": 2001
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "MTRs Pendentes há mais de 30 dias"
+                }
+              },
+              "queryRef": "_Medidas.MTRs Pendentes há mais de 30 dias",
+              "nativeQueryRef": "MTRs Pendentes há mais de 30 dias"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "_Medidas"
+                  }
+                },
+                "Property": "MTRs Pendentes há mais de 30 dias"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "077de129209435611963",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Medidas"
+              }
+            },
+            "Property": "MTRs Pendentes há mais de 30 dias"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

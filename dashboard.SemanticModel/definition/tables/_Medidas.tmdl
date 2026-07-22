@@ -1,0 +1,88 @@
+table _Medidas
+	lineageTag: 68a9b13b-14ca-4d22-b468-d9bcf4dca727
+
+	measure 'Massa Expedida (t)' = SUM(fato_mtr_residuo[quantidadeTon])
+		formatString: #,##0.00
+		lineageTag: 5d2a2bbc-0290-4786-a776-b26a355965f3
+
+	measure 'Massa Recebida (t)' = SUM(fato_mtr_residuo[quantidadeRecebidaTon])
+		formatString: #,##0.00
+		lineageTag: d5b4337d-44d3-4fa5-a52b-56e9cc034594
+
+	measure 'Qtd MTR' = DISTINCTCOUNT(fato_mtr_residuo[manNumero])
+		formatString: #,##0
+		lineageTag: 9e8a6911-71fa-4783-a7e8-3dcfa36ace4c
+
+	measure 'MTRs Recebidos' = CALCULATE([Qtd MTR], fato_mtr[simCodigo] IN {3, 5})
+		formatString: #,##0
+		lineageTag: 784152ff-4dfd-4f38-a00b-ae956ccc03f0
+
+	measure 'Taxa de Recebimento %' = DIVIDE([MTRs Recebidos], CALCULATE([Qtd MTR], fato_mtr[simCodigo] <> 4))
+		formatString: 0.0%
+		lineageTag: a5fb9c8a-9c52-4dcd-84dd-010485e6bd73
+
+	measure 'MTRs Pendentes' = CALCULATE([Qtd MTR], fato_mtr[simCodigo] = 2)
+		formatString: #,##0
+		lineageTag: 4f1e374b-f664-4cd3-8682-9fbcbc8d05da
+
+	measure 'Divergência de Massa (t)' = [Massa Recebida (t)] - [Massa Expedida (t)]
+		formatString: #,##0.00
+		lineageTag: 3acecac0-8e04-484e-b243-0427beeb55df
+
+	measure 'Divergência %' = DIVIDE([Divergência de Massa (t)], [Massa Expedida (t)])
+		formatString: 0.0%
+		lineageTag: 6843ba21-174a-43a7-ba2c-ee03ffd78c40
+
+	measure 'Taxa de Recuperação %' =
+			DIVIDE(
+			    CALCULATE([Massa Expedida (t)], dim_tratamento[destinacaoFinal] = "Recuperacao"),
+			    [Massa Expedida (t)]
+			)
+		formatString: 0.0%
+		lineageTag: dacf6da7-119e-4dea-bbf1-99a664a1c962
+
+	measure 'Massa Perigosa (t)' = CALCULATE([Massa Expedida (t)], dim_residuo[perigoso] = "Sim")
+		formatString: #,##0.00
+		lineageTag: 243883b8-b705-4fff-949c-743f365e5c47
+
+	measure 'Tempo Médio em Trânsito' = AVERAGE(fato_mtr[diasEmTransito])
+		formatString: 0.0
+		lineageTag: 8a116b7a-7a86-4254-a2b9-1e183c3fe84c
+
+	measure 'Massa Expedida YTD' = TOTALYTD([Massa Expedida (t)], dim_calendario[Data])
+		formatString: #,##0.00
+		lineageTag: d0017b01-c07d-479b-9674-bc9ca886b387
+
+	measure 'Massa Expedida (Destinador)' =
+			
+			CALCULATE([Massa Expedida (t)], USERELATIONSHIP(fato_mtr[parCodigoDestinador], dim_parceiro[parCodigo]))
+		formatString: 0.00
+		lineageTag: 4c8d829b-46c4-4251-a0f7-95268a19110d
+
+	measure 'Massa Recebida (Destinador)' =
+			
+			CALCULATE([Massa Recebida (t)], USERELATIONSHIP(fato_mtr[parCodigoDestinador], dim_parceiro[parCodigo]))
+		formatString: 0.00
+		lineageTag: 07bed0c6-db70-4e57-947c-5867ba38853a
+
+	measure 'MTRs Pendentes há mais de 30 dias' =
+			
+			CALCULATE(
+			    [Qtd MTR],
+			    fato_mtr[simCodigo] = 2,
+			    FILTER(fato_mtr, DATEDIFF(fato_mtr[dataExpedicao], TODAY(), DAY) > 30)
+			)
+		formatString: #,##0
+		lineageTag: 068e5cd2-31cf-4102-9d4c-6d208a619d12
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	column Medidas
+		lineageTag: bcab19f9-2f41-4f34-a920-9d1f262efd62
+		isNameInferred
+		sourceColumn: [Medidas]
+
+	partition _Medidas = calculated
+		mode: import
+		source = ROW("Medidas", "SIGOR-MTR")
+

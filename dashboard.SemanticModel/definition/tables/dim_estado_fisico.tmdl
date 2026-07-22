@@ -1,0 +1,26 @@
+table dim_estado_fisico
+	lineageTag: 9d800e19-f8c6-4887-82f3-d5e79cc3c895
+
+	column tieCodigo
+		dataType: int64
+		formatString: 0
+		lineageTag: 4df66aca-4c4f-4c51-bb73-60b856af0078
+		summarizeBy: none
+		sourceColumn: tieCodigo
+
+	column tieDescricao
+		dataType: string
+		lineageTag: 604af758-a88e-408c-8b8b-73e6f5b49e7e
+		summarizeBy: none
+		sourceColumn: tieDescricao
+
+	partition dim_estado_fisico = m
+		mode: import
+		source =
+				let
+					Origem = Csv.Document(File.Contents("C:\Users\Lucas\Documents\Projects\pos_vitor\data\dim_estado_fisico.csv"),[Delimiter=";", Columns=2, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+					Cabecalhos = Table.PromoteHeaders(Origem, [PromoteAllScalars=true]),
+					Tipos = Table.TransformColumnTypes(Cabecalhos,{{"tieCodigo", Int64.Type}, {"tieDescricao", type text}}, "pt-BR")
+				in
+					Tipos
+

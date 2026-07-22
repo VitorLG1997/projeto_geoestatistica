@@ -1,0 +1,30 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: pt-BR
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_ProTooling = ["DevMode"]
+
+annotation PBI_QueryOrder = ["dim_acondicionamento","dim_calendario","dim_classe","dim_estado_fisico","dim_grupo_embalagem","dim_parceiro","dim_residuo","dim_situacao","dim_tratamento","dim_unidade","fato_mtr","fato_mtr_residuo"]
+
+ref table dim_acondicionamento
+ref table dim_calendario
+ref table dim_classe
+ref table dim_estado_fisico
+ref table dim_grupo_embalagem
+ref table dim_parceiro
+ref table dim_residuo
+ref table dim_situacao
+ref table dim_tratamento
+ref table dim_unidade
+ref table fato_mtr
+ref table fato_mtr_residuo
+ref table _Medidas
+
+ref cultureInfo en-US
+

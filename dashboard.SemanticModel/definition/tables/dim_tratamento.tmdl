@@ -1,0 +1,32 @@
+table dim_tratamento
+	lineageTag: c80a5861-3a9f-4dd5-aafb-1e86916f88da
+
+	column traCodigo
+		dataType: int64
+		formatString: 0
+		lineageTag: 05610611-d34c-47ea-96bc-4a98d775bd0c
+		summarizeBy: none
+		sourceColumn: traCodigo
+
+	column traDescricao
+		dataType: string
+		lineageTag: 1961e451-20d2-4c11-ae0f-5afae264c1ac
+		summarizeBy: none
+		sourceColumn: traDescricao
+
+	column destinacaoFinal
+		dataType: string
+		lineageTag: 2fc4f550-c43c-47bf-b91b-a44de461e945
+		summarizeBy: none
+		sourceColumn: destinacaoFinal
+
+	partition dim_tratamento = m
+		mode: import
+		source =
+				let
+					Origem = Csv.Document(File.Contents("C:\Users\Lucas\Documents\Projects\pos_vitor\data\dim_tratamento.csv"),[Delimiter=";", Columns=3, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+					Cabecalhos = Table.PromoteHeaders(Origem, [PromoteAllScalars=true]),
+					Tipos = Table.TransformColumnTypes(Cabecalhos,{{"traCodigo", Int64.Type}, {"traDescricao", type text}, {"destinacaoFinal", type text}}, "pt-BR")
+				in
+					Tipos
+

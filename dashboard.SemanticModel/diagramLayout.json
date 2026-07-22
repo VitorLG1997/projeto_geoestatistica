@@ -1,0 +1,178 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 0,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 1432.25711692278,
+            "y": 614.08047891316164
+          },
+          "nodeIndex": "_Medidas",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 968.37735490937712,
+            "y": -50
+          },
+          "nodeIndex": "dim_acondicionamento",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 426.86901146816194,
+            "y": 1230.1609578263233
+          },
+          "nodeIndex": "dim_calendario",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 604.24979263062482,
+            "y": 357.12387061036475
+          },
+          "nodeIndex": "dim_classe",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1198.25711692278,
+            "y": 418.14316493585284
+          },
+          "nodeIndex": "dim_estado_fisico",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1189.6611920796433,
+            "y": 177.65179995453104
+          },
+          "nodeIndex": "dim_grupo_embalagem",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 337.0222531335769,
+            "y": 904.86773421813143
+          },
+          "nodeIndex": "dim_parceiro",
+          "size": {
+            "height": 272,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 769.61967368455464,
+            "y": 129.34774369243792
+          },
+          "nodeIndex": "dim_residuo",
+          "size": {
+            "height": 176,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 50,
+            "y": 839.29738372489271
+          },
+          "nodeIndex": "dim_situacao",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 714.14564793299917,
+            "y": 1059.2063656967484
+          },
+          "nodeIndex": "dim_tratamento",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1001.1591070203433,
+            "y": 900.56091416220579
+          },
+          "nodeIndex": "dim_unidade",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 623.96743393702957,
+            "y": 599.00631912642677
+          },
+          "nodeIndex": "fato_mtr",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 911.12812358144129,
+            "y": 358.48892130115473
+          },
+          "nodeIndex": "fato_mtr_residuo",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "All tables",
+      "zoomValue": 100,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "All tables",
+  "defaultDiagram": "All tables"
+}

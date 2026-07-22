@@ -1,0 +1,379 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
+  "name": "5d191a42c2be0535b6ae",
+  "position": {
+    "x": 0,
+    "y": 278.96907216494844,
+    "z": 1000,
+    "height": 314.84536082474227,
+    "width": 914.84536082474222,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fato_mtr_residuo"
+                    }
+                  },
+                  "Property": "manNumero"
+                }
+              },
+              "queryRef": "fato_mtr_residuo.manNumero",
+              "nativeQueryRef": "MTR",
+              "displayName": "MTR"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_residuo"
+                    }
+                  },
+                  "Property": "resDescricao"
+                }
+              },
+              "queryRef": "dim_residuo.resDescricao",
+              "nativeQueryRef": "Resíduo",
+              "displayName": "Resíduo"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fato_mtr_residuo"
+                    }
+                  },
+                  "Property": "quantidadeTon"
+                }
+              },
+              "queryRef": "fato_mtr_residuo.quantidadeTon",
+              "nativeQueryRef": "Expedida (t)",
+              "displayName": "Expedida (t)"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fato_mtr_residuo"
+                    }
+                  },
+                  "Property": "quantidadeRecebidaTon"
+                }
+              },
+              "queryRef": "fato_mtr_residuo.quantidadeRecebidaTon",
+              "nativeQueryRef": "Recebida (t)",
+              "displayName": "Recebida (t)"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fato_mtr_residuo"
+                    }
+                  },
+                  "Property": "marJustificativa"
+                }
+              },
+              "queryRef": "fato_mtr_residuo.marJustificativa",
+              "nativeQueryRef": "Justificativa",
+              "displayName": "Justificativa"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "fato_mtr_residuo"
+                  }
+                },
+                "Property": "manNumero"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
+      }
+    },
+    "objects": {
+      "values": [
+        {
+          "properties": {
+            "backColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "FillRule": {
+                      "Input": {
+                        "Measure": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Entity": "_Medidas"
+                            }
+                          },
+                          "Property": "Divergência de Massa (t)"
+                        }
+                      },
+                      "FillRule": {
+                        "linearGradient3": {
+                          "min": {
+                            "color": {
+                              "Literal": {
+                                "Value": "'#D64550'"
+                              }
+                            }
+                          },
+                          "mid": {
+                            "color": {
+                              "Literal": {
+                                "Value": "'#FFFFFF'"
+                              }
+                            },
+                            "value": {
+                              "Literal": {
+                                "Value": "0D"
+                              }
+                            }
+                          },
+                          "max": {
+                            "color": {
+                              "Literal": {
+                                "Value": "'#1AFF00'"
+                              }
+                            }
+                          },
+                          "nullColoringStrategy": {
+                            "strategy": {
+                              "Literal": {
+                                "Value": "'asZero'"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "selector": {
+            "data": [
+              {
+                "dataViewWildcard": {
+                  "matchingOption": 1
+                }
+              }
+            ],
+            "metadata": "fato_mtr_residuo.quantidadeRecebidaTon"
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "' MTRs com Divergência de Massa'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "94fcf23a344e719debe8",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fato_mtr_residuo"
+              }
+            },
+            "Property": "manNumero"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "3745cb705db8b0c42c50",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dim_residuo"
+              }
+            },
+            "Property": "resDescricao"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "2169b3c3cd97a760d620",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fato_mtr_residuo"
+              }
+            },
+            "Property": "quantidadeTon"
+          }
+        },
+        "type": "Advanced",
+        "filter": {
+          "Version": 2,
+          "From": [
+            {
+              "Name": "f",
+              "Entity": "fato_mtr_residuo",
+              "Type": 0
+            }
+          ],
+          "Where": [
+            {
+              "Condition": {
+                "Not": {
+                  "Expression": {
+                    "Comparison": {
+                      "ComparisonKind": 0,
+                      "Left": {
+                        "Column": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Source": "f"
+                            }
+                          },
+                          "Property": "quantidadeTon"
+                        }
+                      },
+                      "Right": {
+                        "Literal": {
+                          "Value": "null"
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "40928eff5970583aea50",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fato_mtr_residuo"
+              }
+            },
+            "Property": "quantidadeRecebidaTon"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "30cdcd027b705c8117b0",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fato_mtr_residuo"
+              }
+            },
+            "Property": "marJustificativa"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "9e6b425007485de726be",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fato_mtr_residuo"
+              }
+            },
+            "Property": "temDivergencia"
+          }
+        },
+        "type": "Categorical",
+        "filter": {
+          "Version": 2,
+          "From": [
+            {
+              "Name": "f",
+              "Entity": "fato_mtr_residuo",
+              "Type": 0
+            }
+          ],
+          "Where": [
+            {
+              "Condition": {
+                "In": {
+                  "Expressions": [
+                    {
+                      "Column": {
+                        "Expression": {
+                          "SourceRef": {
+                            "Source": "f"
+                          }
+                        },
+                        "Property": "temDivergencia"
+                      }
+                    }
+                  ],
+                  "Values": [
+                    [
+                      {
+                        "Literal": {
+                          "Value": "'Sim'"
+                        }
+                      }
+                    ]
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        "howCreated": "User"
+      }
+    ]
+  }
+}

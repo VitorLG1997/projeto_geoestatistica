@@ -1,0 +1,71 @@
+﻿parCodigo;parDescricao;parCnpj;tipoParceiro;municipio;latitude;longitude;uf
+10000;Quimica Alfa GER;43321819600133;Gerador;Bauru;-22,31321;-49,17413;SP
+10001;Papel e Celulose Zeta GER;37940265423511;Gerador;Sao Jose dos Campos;-23,21842;-45,91794;SP
+10002;Prefeitura de Omega GER;07816184959310;Gerador;Sorocaba;-23,4628;-47,38706;SP
+10003;Construtora Beta GER;64752553419283;Gerador;Campinas;-22,99068;-47,09153;SP
+10004;Papel e Celulose Delta GER;50305641395376;Gerador;Bauru;-22,22218;-49,02622;SP
+10005;Industria Alimenticia Gama GER;38849696532871;Gerador;Santos;-23,89941;-46,24694;SP
+10006;Hospital Zeta GER;91669784801845;Gerador;Santos;-24,05403;-46,34926;SP
+10007;Metalurgica Omega GER;82814893252880;Gerador;Cubatao;-23,87175;-46,42803;SP
+10008;Farmaceutica Omega GER;30391171822782;Gerador;Campinas;-22,96629;-46,97322;SP
+10009;Construtora Kappa GER;34657871331509;Gerador;Guarulhos;-23,44086;-46,51207;SP
+10010;Quimica Alfa GER;31051834738299;Gerador;Sao Paulo;-23,55706;-46,56499;SP
+10011;Construtora Beta GER;16566701065133;Gerador;Guarulhos;-23,52815;-46,54563;SP
+10012;Hospital Omega GER;73178108013267;Gerador;Guarulhos;-23,45827;-46,44578;SP
+10013;Hospital Zeta GER;06474687234309;Gerador;Sao Paulo;-23,49392;-46,73867;SP
+10014;Metalurgica Alfa GER;97882081219136;Gerador;Sorocaba;-23,59273;-47,35893;SP
+10015;Prefeitura de Lambda GER;09169985435346;Gerador;Sao Jose dos Campos;-23,27819;-45,84918;SP
+10016;Farmaceutica Beta GER;07991183842513;Gerador;Cubatao;-23,92681;-46,50744;SP
+10017;Industria Alimenticia Lambda GER;80841241182449;Gerador;Paulinia;-22,83085;-47,19201;SP
+10018;Industria Alimenticia Kappa GER;74016400524278;Gerador;Bauru;-22,26514;-49,04588;SP
+10019;Quimica Gama GER;80598262045053;Gerador;Campinas;-22,8662;-47,02254;SP
+10020;Papel e Celulose Zeta GER;92322602563421;Gerador;Sorocaba;-23,52969;-47,56331;SP
+10021;Construtora Delta GER;75433036541458;Gerador;Cubatao;-23,91958;-46,30982;SP
+10022;Farmaceutica Alfa GER;14294019655698;Gerador;Paulinia;-22,85365;-47,05842;SP
+10023;Industria Alimenticia Alfa GER;60883561595148;Gerador;Sao Jose dos Campos;-23,23537;-45,90609;SP
+10024;Industria Alimenticia Kappa GER;23662994680443;Gerador;Guarulhos;-23,47063;-46,5141;SP
+10025;Farmaceutica Ipsilon GER;77387214895134;Gerador;Bauru;-22,38059;-49,13271;SP
+10026;Metalurgica Delta GER;79176936763201;Gerador;Sao Paulo;-23,48368;-46,70078;SP
+10027;Papel e Celulose Ipsilon GER;08317278895798;Gerador;Sao Bernardo do Campo;-23,71148;-46,46735;SP
+10028;Hospital Ipsilon GER;74348734714345;Gerador;Cubatao;-23,93877;-46,41566;SP
+10029;Hospital Delta GER;62316658760366;Gerador;Santos;-23,86364;-46,31342;SP
+10030;Metalurgica Lambda GER;67054668893734;Gerador;Sao Bernardo do Campo;-23,7093;-46,67803;SP
+10031;Automotiva Gama GER;72980699016272;Gerador;Sorocaba;-23,60943;-47,48162;SP
+10032;Textil Sigma GER;56464170805310;Gerador;Sao Jose dos Campos;-23,12858;-45,77619;SP
+10033;Metalurgica Lambda GER;23271937452991;Gerador;Sao Jose dos Campos;-23,12293;-45,9648;SP
+10034;Quimica Lambda GER;04966319314919;Gerador;Ribeirao Preto;-21,10967;-47,84697;SP
+10035;Farmaceutica Beta GER;85067165726284;Gerador;Guarulhos;-23,42598;-46,43259;SP
+10036;Textil Zeta GER;94531473799650;Gerador;Cubatao;-23,89687;-46,4673;SP
+10037;Construtora Sigma GER;45494808313678;Gerador;Cubatao;-23,83354;-46,37955;SP
+10038;Textil Ipsilon GER;01436349578856;Gerador;Bauru;-22,19531;-49,04841;SP
+10039;Textil Omega GER;44313518233749;Gerador;Sorocaba;-23,38711;-47,44669;SP
+10040;Quimica Delta GER;43524082400842;Gerador;Ribeirao Preto;-21,14441;-47,74963;SP
+10041;Metalurgica Lambda GER;47775204711671;Gerador;Campinas;-22,89141;-47,01785;SP
+10042;Hospital Lambda GER;41318699938677;Gerador;Santos;-24,00944;-46,31235;SP
+10043;Industria Alimenticia Lambda GER;90913341232812;Gerador;Guarulhos;-23,57316;-46,54518;SP
+10044;Textil Omega GER;03447134936183;Gerador;Piracicaba;-22,68987;-47,55118;SP
+20000;Ambiental Alfa TRA;24994717464887;Transportador;Santos;-23,97574;-46,31007;SP
+20001;Transportes Lambda TRA;40139904902787;Transportador;Guarulhos;-23,35394;-46,60974;SP
+20002;EcoTransporte Ipsilon TRA;17565512567468;Transportador;Piracicaba;-22,83649;-47,74807;SP
+20003;Transportes Beta TRA;68087603859770;Transportador;Ribeirao Preto;-21,24865;-47,79849;SP
+20004;EcoTransporte Ipsilon TRA;10932480861317;Transportador;Ribeirao Preto;-21,07021;-47,77485;SP
+20005;EcoTransporte Omega TRA;84677378263982;Transportador;Santos;-23,87343;-46,3873;SP
+20006;Transportes Kappa TRA;40449972787558;Transportador;Guarulhos;-23,39071;-46,56277;SP
+20007;Logistica Delta TRA;96360576627028;Transportador;Sorocaba;-23,38982;-47,49292;SP
+20008;EcoTransporte Beta TRA;87026217459615;Transportador;Campinas;-22,82534;-46,97636;SP
+20009;Transportes Ipsilon TRA;80913431611724;Transportador;Guarulhos;-23,35698;-46,64226;SP
+20010;Transportes Sigma TRA;56238692221969;Transportador;Sao Paulo;-23,50655;-46,63386;SP
+20011;Logistica Delta TRA;74740748217594;Transportador;Piracicaba;-22,69195;-47,66737;SP
+30000;Incineradora Omega DES;36713695944064;Destinador;Ribeirao Preto;-21,29556;-47,72268;SP
+30001;Aterro Lambda DES;74395339421047;Destinador;Sao Bernardo do Campo;-23,80589;-46,59743;SP
+30002;Aterro Omega DES;56232858842474;Destinador;Santos;-23,90163;-46,37231;SP
+30003;Incineradora Beta DES;23685160481754;Destinador;Campinas;-22,88961;-46,98522;SP
+30004;Aterro Delta DES;70985931746120;Destinador;Sorocaba;-23,3944;-47,49955;SP
+30005;Aterro Beta DES;38267586926179;Destinador;Cubatao;-23,91755;-46,31693;SP
+30006;Coprocessamento Delta DES;77351585064317;Destinador;Sao Paulo;-23,6485;-46,70239;SP
+30007;Central de Tratamento Alfa DES;05329318393352;Destinador;Bauru;-22,24523;-49,03746;SP
+30008;Recicladora Gama DES;84210205395024;Destinador;Ribeirao Preto;-21,28492;-47,75229;SP
+40000;Armazenador Temporario Beta ARM;77589178390847;Armazenador Temporario;Paulinia;-22,727;-47,26682;SP
+40001;Armazenador Temporario Zeta ARM;17711592124998;Armazenador Temporario;Cubatao;-23,84458;-46,45388;SP
+40002;Armazenador Temporario Ipsilon ARM;89611836736576;Armazenador Temporario;Piracicaba;-22,74546;-47,74638;SP
+40003;Armazenador Temporario Omega ARM;52711116152809;Armazenador Temporario;Guarulhos;-23,34421;-46,5185;SP

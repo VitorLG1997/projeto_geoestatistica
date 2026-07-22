@@ -1,0 +1,59 @@
+relationship b1c975fa-abec-4afd-b835-991fc339918a
+	fromColumn: fato_mtr_residuo.manNumero
+	toColumn: fato_mtr.manNumero
+
+relationship 6b94c1e6-67e9-4781-bb21-9e5597ea2683
+	fromColumn: fato_mtr_residuo.resCodigoIbama
+	toColumn: dim_residuo.resCodigoIbama
+
+relationship e0d9c419-9abe-42c9-89fa-b58e4ffcd942
+	fromColumn: fato_mtr_residuo.claCodigo
+	toColumn: dim_classe.claCodigo
+
+relationship 384182d6-db0d-4091-a633-41e7543b6882
+	fromColumn: fato_mtr_residuo.uniCodigo
+	toColumn: dim_unidade.uniCodigo
+
+relationship 4c4d7754-2137-4414-9841-dc8460677c68
+	fromColumn: fato_mtr_residuo.traCodigo
+	toColumn: dim_tratamento.traCodigo
+
+relationship e19129b7-339d-46e4-9bd3-fda6711c8d29
+	fromColumn: fato_mtr_residuo.tieCodigo
+	toColumn: dim_estado_fisico.tieCodigo
+
+relationship 7fcc5d48-5e46-4c82-9161-f5eb3b74504a
+	fromColumn: fato_mtr_residuo.tiaCodigo
+	toColumn: dim_acondicionamento.tiaCodigo
+
+relationship dfc08972-46eb-4b50-8118-52fcf76c8764
+	fromColumn: fato_mtr_residuo.greCodigo
+	toColumn: dim_grupo_embalagem.greCodigo
+
+relationship 6f87bbcd-1928-4a68-a952-22e2cf067bea
+	fromColumn: fato_mtr.simCodigo
+	toColumn: dim_situacao.simCodigo
+
+relationship 21474c46-ac35-4c66-9eaa-81fad98cc400
+	fromColumn: fato_mtr.parCodigoGerador
+	toColumn: dim_parceiro.parCodigo
+
+relationship 51b28019-4a35-4bd4-b789-db3822b347fb
+	isActive: false
+	fromColumn: fato_mtr.parCodigoTransportador
+	toColumn: dim_parceiro.parCodigo
+
+relationship a1d8fc12-0d12-4cf7-980e-8a51479b71f0
+	isActive: false
+	fromColumn: fato_mtr.parCodigoDestinador
+	toColumn: dim_parceiro.parCodigo
+
+relationship 3bcc4051-d881-4627-9a5d-b43e1f22bbc1
+	isActive: false
+	fromColumn: fato_mtr.parCodigoArmazenador
+	toColumn: dim_parceiro.parCodigo
+
+relationship 76fc8f07-0236-443f-9e60-b0009cb75eee
+	fromColumn: fato_mtr.dataExpedicao
+	toColumn: dim_calendario.Data
+

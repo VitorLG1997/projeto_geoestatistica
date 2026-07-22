@@ -1,0 +1,26 @@
+table dim_situacao
+	lineageTag: 05f5cc4f-2a9e-4046-bcff-8bc50f63b1fb
+
+	column simCodigo
+		dataType: int64
+		formatString: 0
+		lineageTag: 36efdd71-3580-4e80-8ead-4e5552888d79
+		summarizeBy: none
+		sourceColumn: simCodigo
+
+	column simDescricao
+		dataType: string
+		lineageTag: 7f1486b5-23a5-4166-9fa9-468055eb6773
+		summarizeBy: none
+		sourceColumn: simDescricao
+
+	partition dim_situacao = m
+		mode: import
+		source =
+				let
+					Origem = Csv.Document(File.Contents("C:\Users\Lucas\Documents\Projects\pos_vitor\data\dim_situacao.csv"),[Delimiter=";", Columns=2, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+					Cabecalhos = Table.PromoteHeaders(Origem, [PromoteAllScalars=true]),
+					Tipos = Table.TransformColumnTypes(Cabecalhos,{{"simCodigo", Int64.Type}, {"simDescricao", type text}}, "pt-BR")
+				in
+					Tipos
+

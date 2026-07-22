@@ -1,0 +1,63 @@
+table dim_calendario
+	lineageTag: a761410f-6e8f-4b95-a343-276ae8a8ffbc
+	dataCategory: Time
+
+	column Data
+		dataType: dateTime
+		isKey
+		formatString: Short Date
+		lineageTag: 3d0d5d06-46b4-4c48-bf81-ce41cfdee8ed
+		summarizeBy: none
+		sourceColumn: Data
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Ano
+		dataType: int64
+		formatString: 0
+		lineageTag: a56ada20-628a-45fa-84c2-d80a054880c2
+		summarizeBy: none
+		sourceColumn: Ano
+
+	column Mes
+		dataType: int64
+		formatString: 0
+		lineageTag: 9d25b5f6-8c70-49f2-aa63-b07e60e4eabb
+		summarizeBy: none
+		sourceColumn: Mes
+
+	column NomeMes
+		dataType: string
+		lineageTag: 51a5f629-363f-41be-a93d-821510b9d490
+		summarizeBy: none
+		sourceColumn: NomeMes
+
+	column AnoMes
+		dataType: string
+		lineageTag: df10d72a-bd1a-4dc3-a13d-8bb67310a392
+		summarizeBy: none
+		sourceColumn: AnoMes
+
+	column Trimestre
+		dataType: string
+		lineageTag: 5da1e3c3-ffac-4858-a8ec-6d5863e1abe8
+		summarizeBy: none
+		sourceColumn: Trimestre
+
+	column Semana
+		dataType: int64
+		formatString: 0
+		lineageTag: 931d8ce1-d4e9-4379-8af9-ece4054db4c4
+		summarizeBy: none
+		sourceColumn: Semana
+
+	partition dim_calendario = m
+		mode: import
+		source =
+				let
+					Origem = Csv.Document(File.Contents("C:\Users\Lucas\Documents\Projects\pos_vitor\data\dim_calendario.csv"),[Delimiter=";", Columns=7, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+					Cabecalhos = Table.PromoteHeaders(Origem, [PromoteAllScalars=true]),
+					Tipos = Table.TransformColumnTypes(Cabecalhos,{{"Data", type date}, {"Ano", Int64.Type}, {"Mes", Int64.Type}, {"NomeMes", type text}, {"AnoMes", type text}, {"Trimestre", type text}, {"Semana", Int64.Type}}, "pt-BR")
+				in
+					Tipos
+

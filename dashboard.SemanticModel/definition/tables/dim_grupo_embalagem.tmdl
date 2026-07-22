@@ -1,0 +1,26 @@
+table dim_grupo_embalagem
+	lineageTag: 9a43875d-78d6-4622-a2d5-5d4eea6dfe1c
+
+	column greCodigo
+		dataType: int64
+		formatString: 0
+		lineageTag: 979e3336-bce1-4ca6-b12f-5d743d751dbe
+		summarizeBy: none
+		sourceColumn: greCodigo
+
+	column greDescricao
+		dataType: string
+		lineageTag: a806b5c7-5378-4250-8463-97f8fb151a85
+		summarizeBy: none
+		sourceColumn: greDescricao
+
+	partition dim_grupo_embalagem = m
+		mode: import
+		source =
+				let
+					Origem = Csv.Document(File.Contents("C:\Users\Lucas\Documents\Projects\pos_vitor\data\dim_grupo_embalagem.csv"),[Delimiter=";", Columns=2, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+					Cabecalhos = Table.PromoteHeaders(Origem, [PromoteAllScalars=true]),
+					Tipos = Table.TransformColumnTypes(Cabecalhos,{{"greCodigo", Int64.Type}, {"greDescricao", type text}}, "pt-BR")
+				in
+					Tipos
+
